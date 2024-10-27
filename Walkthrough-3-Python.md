@@ -8,6 +8,14 @@ Order is important because each program uses a previous one.
 1. We use the tool `poetry` because it efficiently manages dependencies for Python code
 1. We use the tool `poethepoet` because it simplifies common Python development tasks
 
+Further reading on these Python tools, their uses, and how they work together
+
+- [Three python tools to rule them all]
+  - However, unlike the author, we keep the default poetry behavior for Python virtual environments
+  - The main workflow difference is that we use `poetry run some_command` rather than using `pyenv rehash` to call commands
+- [Python Virtual Environments: A Primer]
+  - Explains what Python virtual environments are, why they are useful, and how they work
+
 ## Disable aliases for Python
 
 Open the **Windows Settings** app and navigate to
@@ -76,13 +84,14 @@ pyenv versions
 Open PowerShell and [install **pipx**] with `python` and `pyenv`
 
 ```pwsh
-# Install pipx using the active Python version
+# Upgrade the pip installer and then install pipx (uses the active Python version)
+python -m pip install --upgrade pip
 python -m pip install --user pipx
 ```
 
 ```pwsh
 # Make pipx available as a command
-pyenv rehash
+python -m pipx ensurepath
 ```
 
 Confirm that `pipx` has been installed
@@ -146,6 +155,8 @@ poetry self show plugins
 
 ## pyright
 
+[Three python tools to rule them all]: https://diegoquintanav.github.io/poetry-primer.html
+[Python Virtual Environments: A Primer]: https://realpython.com/python-virtual-environments-a-primer/
 [install **pyenv-win**]: https://pyenv-win.github.io/pyenv-win/docs/installation.html#powershell
 [use `pyenv`]: https://pyenv-win.github.io/pyenv-win/#usage
 [install **pipx**]: https://pipx.pypa.io/stable/installation/#on-windows
