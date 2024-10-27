@@ -68,10 +68,7 @@ poetry poe lint
 
 # Workflows
 
-## GitHub
-
-- [Using issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues)
-- [Collaborating with pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests)
+See the sections under the [Workflows](../Workflows) page.
 
 # First time setup
 
