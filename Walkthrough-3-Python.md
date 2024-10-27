@@ -5,6 +5,7 @@ Order is important because each program uses a previous one.
 1. Disable the Python aliases included with Windows because they interfere with these tools
 1. We use the tool `pyenv` because it quickly installs and easily switches between any version of Python
 1. We use the tool `pipx` because it quickly installs Python tools as commands
+1. We use the tool `poetry` because it simplifies programming Python code
 
 ## Disable aliases for Python
 
@@ -31,11 +32,8 @@ Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/pyenv
 Open a new PowerShell tab and confirm that `pyenv` has been installed using this command
 
 ```pwsh
+# Show the version of pyenv
 pyenv --version
-```
-
-```pwsh
-pyenv 3.1.1       # or similar
 ```
 
 ## Python
@@ -95,6 +93,20 @@ pipx list
 
 ## poetry
 
+Open PowerShell and [install **poetry**] with `pipx`
+
+```pwsh
+# Install poetry using pipx
+pipx install poetry
+```
+
+Confirm that `poetry` has been installed
+
+```pwsh
+# Show poetry version information
+poetry about
+```
+
 ## poethepoet
 
 # Testing
@@ -108,3 +120,4 @@ pipx list
 [install **pyenv-win** with PowerShell]: https://pyenv-win.github.io/pyenv-win/docs/installation.html#powershell
 [use `pyenv`]: https://pyenv-win.github.io/pyenv-win/#usage
 [install **pipx**]: https://pipx.pypa.io/stable/installation/#on-windows
+[install **poetry**]: https://python-poetry.org/docs/#installing-with-pipx
