@@ -1,4 +1,4 @@
-# VS Code
+# Visual Studio Code
 
 Install the [Visual Studio Code] text editor and follow the [getting started tutorial]. There are also guides for [using git] and for [developing Python].
 
