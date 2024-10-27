@@ -12,11 +12,9 @@
 
 ## Do once
 
-```pwsh
-# Get the source
-git clone https://github.com/wireddown/qt-py-s3-daq-app.git
-cd qt-py-s3-daq-app
+ℹ️ If these tools and commands are not on your system, go to the section [First time setup](#First-time-setup) at the bottom.
 
+```pwsh
 # Install Python
 pyenv update
 pyenv install 3.11.9
@@ -29,12 +27,16 @@ pipx install poetry
 pipx install poethepoet
 poetry self add 'poethepoet[poetry_plugin]'
 
+# Install the QT Py tools
+pipx install circup
+
+# Get the source
+git clone https://github.com/wireddown/qt-py-s3-daq-app.git
+cd qt-py-s3-daq-app
+
 # Install the dependencies
 poetry install
 poetry check
-
-# Install the QT Py tools
-pipx install circup
 ```
 
 ## PC dev loop
@@ -56,6 +58,7 @@ poetry poe lint
 
 | Name          | Purpose | Link |
 |---------------|---------|------|
+| **Python**    | 🐍 Language | https://docs.python.org/3/ |
 | **pyenv-win** | ⚙️ Core tool | https://pyenv-win.github.io/pyenv-win/ |
 | **pipx**      | ⚙️ Core tool | https://pipx.pypa.io/stable/ |
 | **poetry**    | ⚙️ Core tool | https://python-poetry.org/docs/ |
