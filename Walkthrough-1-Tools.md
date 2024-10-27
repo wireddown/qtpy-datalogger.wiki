@@ -8,7 +8,7 @@ We recommend this because it is an excellent and mature general purpose programm
 
 Install the [Windows Terminal] application and configure it for your preferences.
 
-We recommend this because it hosts shells in tabs like a web browser and supports easier copy-paste actions.
+We recommend this because it hosts shells in tabs like a web browser and supports typical copy-paste actions.
 
 # PowerShell 7.x
 
