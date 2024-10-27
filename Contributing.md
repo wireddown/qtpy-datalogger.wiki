@@ -71,7 +71,7 @@ poetry poe lint
 
 # Workflows
 
-See the sections under the [Workflows](../Workflows) page.
+See the sections under the [Workflows](Workflows) page.
 
 # First time setup
 
