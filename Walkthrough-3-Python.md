@@ -90,7 +90,7 @@ Confirm that `pipx` has been installed
 ```pwsh
 # Show information about installed commands
 pipx list
-``
+```
 
 ## poetry
 
