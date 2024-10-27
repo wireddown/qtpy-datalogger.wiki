@@ -24,6 +24,7 @@ Scroll down the list and disable these two entries
 Open Windows Terminal and [install **pyenv-win** with PowerShell] using this command
 
 ```pwsh
+# Download the installation script and run it
 Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/pyenv-win/pyenv-win/master/pyenv-win/install-pyenv-win.ps1" -OutFile "./install-pyenv-win.ps1"; &"./install-pyenv-win.ps1"
 ```
 
