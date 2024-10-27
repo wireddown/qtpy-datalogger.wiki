@@ -55,7 +55,7 @@ poetry poe lint
 
 ## QT Py dev loop
 
-## Reference documentation
+# Reference documentation
 
 | Name          | Purpose | Link |
 |---------------|---------|------|
