@@ -5,7 +5,8 @@ Order is important because each program uses a previous one.
 1. Disable the Python aliases included with Windows because they interfere with these tools
 1. We use the tool `pyenv` because it quickly installs and easily switches between any version of Python
 1. We use the tool `pipx` because it quickly installs Python tools as commands
-1. We use the tool `poetry` because it simplifies programming Python code
+1. We use the tool `poetry` because it efficiently manages dependencies for Python code
+1. We use the tool `poethepoet` because it simplifies common Python development tasks
 
 ## Disable aliases for Python
 
@@ -15,21 +16,21 @@ Open the **Windows Settings** app and navigate to
 
 Scroll down the list and disable these two entries
 
-1. **App Installer**
-   * `python.exe`
-1. **App Installer**
-   * `python3.exe`
+* **App Installer**
+  * `python.exe`
+* **App Installer**
+  * `python3.exe`
 
 ## pyenv-win
 
-Open Windows Terminal and [install **pyenv-win** with PowerShell] using this command
+Open PowerShell in Windows Terminal and [install **pyenv-win**] using this command
 
 ```pwsh
 # Download the installation script and run it
 Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/pyenv-win/pyenv-win/master/pyenv-win/install-pyenv-win.ps1" -OutFile "./install-pyenv-win.ps1"; &"./install-pyenv-win.ps1"
 ```
 
-Open a new PowerShell tab and confirm that `pyenv` has been installed using this command
+Open a new PowerShell tab and confirm that `pyenv` has been installed
 
 ```pwsh
 # Show the version of pyenv
@@ -66,7 +67,7 @@ pyenv version
 ```
 
 ```pwsh
-# See all installed and selectable versions
+# Show all installed and selectable versions
 pyenv versions
 ```
 
@@ -109,6 +110,34 @@ poetry about
 
 ## poethepoet
 
+Open PowerShell and [install **poethepoet**] with `pipx`
+
+```pwsh
+# Install poethepoet using pipx
+pipx install poethepoet
+```
+
+Confirm that `poe` has been installed
+
+```pwsh
+# Show poe version information
+poe --version
+```
+
+Add `poethepoet` as a `poetry` plugin
+
+```pwsh
+# Add poethepoet as a poetry plugin
+poetry self add 'poethepoet[poetry_plugin]'
+```
+
+Confirm that `poetry` can use `poe`
+
+```pwsh
+# Show all poetry plugins and their versions
+poetry self show plugins
+```
+
 # Testing
 
 # Analyzers
@@ -117,7 +146,8 @@ poetry about
 
 ## pyright
 
-[install **pyenv-win** with PowerShell]: https://pyenv-win.github.io/pyenv-win/docs/installation.html#powershell
+[install **pyenv-win**]: https://pyenv-win.github.io/pyenv-win/docs/installation.html#powershell
 [use `pyenv`]: https://pyenv-win.github.io/pyenv-win/#usage
 [install **pipx**]: https://pipx.pypa.io/stable/installation/#on-windows
 [install **poetry**]: https://python-poetry.org/docs/#installing-with-pipx
+[install **poethepoet**]: https://poethepoet.natn.io/installation.html
