@@ -1,15 +1,16 @@
 # Installation
 
-Follow these in order because these programs rely on those before them.
+Order is important because each program uses a previous one.
 
 1. Disable the Python aliases included with Windows because they interfere with these tools
 1. We use the tool `pyenv` because it quickly installs and easily switches between any version of Python
+1. We use the tool `pipx` because it quickly installs Python tools as commands
 
 ## Disable aliases for Python
 
-Open the Windows Settings app and navigate to
+Open the **Windows Settings** app and navigate to
 
-**Settings ➡️ Apps ➡️ Advanced app settings ➡️ App execution aliases**
+**⚙️ Settings ➡️ Apps ➡️ Advanced app settings ➡️ App execution aliases**
 
 Scroll down the list and disable these two entries
 
@@ -38,7 +39,7 @@ pyenv 3.1.1       # or similar
 
 ## Python
 
-Use `pyenv` to install and select active Python versions.
+Open PowerShell and [use `pyenv`] to install and select active Python versions
 
 ```pwsh
 # Update the available versions
@@ -72,6 +73,25 @@ pyenv versions
 
 ## pipx
 
+Open PowerShell and [install **pipx**] with `python` and `pyenv`
+
+```pwsh
+# Install pipx using the active Python version
+python -m pip install --user pipx
+```
+
+```pwsh
+# Make pipx available as a command
+pyenv rehash
+```
+
+Confirm that `pipx` has been installed
+
+```pwsh
+# Show information about installed commands
+pipx list
+``
+
 ## poetry
 
 ## poethepoet
@@ -84,4 +104,6 @@ pyenv versions
 
 ## pyright
 
-[install **pyenv-win** with PowerShell]: https://pyenv-win.github.io/pyenv-win/docs/installation.html
+[install **pyenv-win** with PowerShell]: https://pyenv-win.github.io/pyenv-win/docs/installation.html#powershell
+[use `pyenv`]: https://pyenv-win.github.io/pyenv-win/#usage
+[install **pipx**]: https://pipx.pypa.io/stable/installation/#on-windows
