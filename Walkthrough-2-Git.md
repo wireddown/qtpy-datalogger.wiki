@@ -6,7 +6,7 @@ Install [Git for Windows] and keep the default options in the installer dialog p
 
 Optionally, install [GitHub Desktop] and [authenticate with GitHub].
 
-Even though Visual Studio Code supports git, this is recommended because it doesn't have a text editor and narrows your focus to just git actions.
+We recommend GitHub Desktop because it is designed to be an application for git and GitHub actions.
 
 # Practical exercises
 
