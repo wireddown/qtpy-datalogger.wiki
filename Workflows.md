@@ -3,6 +3,10 @@
 ## Open a pull request
 
 Follow the GitHub flow for [collaborating with pull requests].
+1. Create a branch
+1. Commit changes to it
+1. Publish your branch
+1. Create a pull request
 
 # Issues
 
