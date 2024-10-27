@@ -6,12 +6,14 @@ Install [Git for Windows] and keep the default options in the installer dialog p
 
 Optionally, install [GitHub Desktop] and [authenticate with GitHub].
 
+Even though Visual Studio Code supports git, this is recommended because it doesn't have a text editor and narrows your focus to just git actions.
+
 # Practical exercises
 
-1. Complete the full [pull request workflow tutorial] to create your own profile README from your browser
-1. Repeat the tutorial [using GitHub Desktop] and update your profile README page
-1. Repeat the tutorial [using Visual Studio Code] and update your profile README page
-1. Repeat the tutorial [using git commands] when possible and update your profile README page
+1. Complete the full [pull request workflow tutorial] to create your own profile README from your browser.
+1. Repeat the tutorial [using GitHub Desktop] and update your profile README page.
+1. Repeat the tutorial [using Visual Studio Code] and update your profile README page.
+1. Repeat the tutorial [using git commands] when possible and update your profile README page.
 
 [Git for Windows]: https://gitforwindows.org/
 [GitHub Desktop]: https://desktop.github.com/download/
