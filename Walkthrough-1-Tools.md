@@ -1,6 +1,6 @@
 # Visual Studio Code
 
-Install the [Visual Studio Code] text editor and follow the [getting started tutorial]. There are also guides for [using git] and for [developing Python].
+Install the [Visual Studio Code] text editor and review the [getting started tutorial]. There are also guides for [using git] and for [developing Python].
 
 We recommend this because it is an excellent and mature general purpose programming application with syntax highlighting, debugging, and extensions.
 
