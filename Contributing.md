@@ -14,6 +14,8 @@
 
 ℹ️ If these tools and commands are not on your system, go to the section [First time setup](#First-time-setup) at the bottom.
 
+#### Install and configure tools
+
 ```pwsh
 # Install Python
 pyenv update
@@ -30,7 +32,11 @@ poetry self add 'poethepoet[poetry_plugin]'
 
 # Install the QT Py tools
 pipx install circup
+```
 
+#### Initialize the application environment
+
+```
 # Get the source
 git clone https://github.com/wireddown/qt-py-s3-daq-app.git
 cd qt-py-s3-daq-app
