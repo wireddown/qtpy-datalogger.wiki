@@ -2,7 +2,21 @@
 
 Follow these in order because these programs rely on those before them.
 
-1. The tool `pyenv` lets you quickly install and easily switch between any version of Python
+1. Disable the Python aliases included with Windows because they interfere with these tools
+1. We use the tool `pyenv` because it quickly installs and easily switches between any version of Python
+
+## Disable aliases for Python
+
+Open the Windows Settings app and navigate to
+
+**Settings ➡️ Apps ➡️ Advanced app settings ➡️ App execution aliases**
+
+Scroll down the list and disable these two entries
+
+1. **App Installer**
+   * `python.exe`
+1. **App Installer**
+   * `python3.exe`
 
 ## pyenv-win
 
