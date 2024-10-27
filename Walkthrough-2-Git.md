@@ -14,6 +14,7 @@ Even though Visual Studio Code supports git, this is recommended because it does
 1. Repeat the tutorial [using GitHub Desktop] and update your profile README page.
 1. Repeat the tutorial [using Visual Studio Code] and update your profile README page.
 1. Repeat the tutorial [using git commands] when possible and update your profile README page.
+1. Choose another tutorial from [the GitHub skills] collection.
 
 [Git for Windows]: https://gitforwindows.org/
 [GitHub Desktop]: https://desktop.github.com/download/
@@ -22,3 +23,4 @@ Even though Visual Studio Code supports git, this is recommended because it does
 [using GitHub Desktop]: https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop#part-3-contributing-to-projects-with-github-desktop
 [using Visual Studio Code]: https://code.visualstudio.com/docs/sourcecontrol/overview
 [using git commands]: https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project
+[the GitHub skills]: https://skills.github.com/
