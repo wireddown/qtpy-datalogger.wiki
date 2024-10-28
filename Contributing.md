@@ -14,7 +14,7 @@
 
 ℹ️ If these tools and commands are not on your system, go to the section [First time setup](#First-time-setup) at the bottom.
 
-#### Install and configure tools
+**Install and configure tools**
 
 ```pwsh
 # Install Python
@@ -34,7 +34,7 @@ poetry self add 'poethepoet[poetry_plugin]'
 pipx install circup
 ```
 
-#### Initialize the application environment
+**Initialize the application environment**
 
 ```
 # Get the source
