@@ -53,10 +53,10 @@ poetry check
 poetry run qtpy_datalogger [OPTIONS]
 
 # Run the tests
-poetry poe test
+poe test
 
 # Run the analyzers
-poetry poe lint
+poe lint
 ```
 
 ## QT Py dev loop
