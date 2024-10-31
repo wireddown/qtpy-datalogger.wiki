@@ -49,8 +49,11 @@ poetry check
 ## PC dev loop
 
 ```pwsh
+# Enter the virtual environment
+poetry shell
+
 # Run the program
-poetry run qtpy_datalogger [OPTIONS]
+qtpy-datalogger [OPTIONS]
 
 # Run the tests
 poe test
