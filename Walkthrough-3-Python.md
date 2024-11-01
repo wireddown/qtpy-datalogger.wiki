@@ -11,7 +11,7 @@ Order is important because each program uses a previous one.
 Further reading on these Python tools, their uses, and how they work together
 
 - [Three python tools to rule them all]
-  - However, unlike the author, we keep the default poetry behavior for Python virtual environments
+  - However, unlike the author, we let poetry keep control over its Python virtual environment
   - The main workflow difference is that we use `poetry shell` rather than using `pyenv rehash` to call commands
 - [Python Virtual Environments: A Primer]
   - Explains what Python virtual environments are, why they are useful, and how they work
