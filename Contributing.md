@@ -60,6 +60,9 @@ poe test
 
 # Run the analyzers
 poe lint
+
+# Apply the safe analyzer fixes
+poe fix
 ```
 
 ## QT Py dev loop
