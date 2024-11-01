@@ -36,7 +36,7 @@ pipx install circup
 
 **Initialize the application environment**
 
-```
+```pwsh
 # Get the source
 git clone https://github.com/wireddown/qt-py-s3-daq-app.git
 cd qt-py-s3-daq-app
