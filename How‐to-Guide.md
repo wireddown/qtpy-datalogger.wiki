@@ -7,3 +7,5 @@
 # Fix analyzer errors
 
 # Update dependencies
+
+# Manage GitHub workflows
