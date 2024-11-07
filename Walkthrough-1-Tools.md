@@ -27,6 +27,7 @@ We recommend this because it hosts shells in tabs like a web browser and support
 
 - Automatically [copy selection to clipboard](https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction#automatically-copy-selection-to-clipboard)
 - [CaskaydiaCove Nerd Font](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#install-a-nerd-font) font face
+  - VS Code can use the "CaskaydiaCove Nerd Font Mono" variant in its terminal with the setting `terminal.integrated.fontFamily`
 
 # PowerShell 7.x
 
