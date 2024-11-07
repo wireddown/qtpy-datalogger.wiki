@@ -82,9 +82,9 @@ poe fix
 | **click**     | 📦 Dependency package | https://click.palletsprojects.com/en/8.1.x/ |
 | **circup**    | 🤖 QT Py tool | https://github.com/adafruit/circup?tab=readme-ov-file#usage |
 
-# Workflows
+# Pull requests and Issues
 
-See the sections under the [Workflows](Workflows) page.
+See the sections under the [Workflows](Workflows) page for outlines.
 
 # First time setup
 
