@@ -17,6 +17,19 @@ This table lists useful VS Code [extensions](https://marketplace.visualstudio.co
 | [tamasfe.**even-better-toml**](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml) | 📑 Syntax highlighting and validation for `toml` files |
 | [ms-toolsai.**jupyter**](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) | 📔 Use your own venv as a Jupyter kernel |
 
+## Recommended settings
+
+- Enable `editor.smoothScrolling`
+- Enable `diffEditor.experimental.showMoves`
+- Enable `diffEditor.experimental.useTrueInlineView`
+- Enable `files.insertFinalNewline`
+- Enable `files.trimFinalNewlines`
+- Enable `files.trimTrailingWhitespace`
+- Enable `workbench.list.smoothScrolling`
+- Enable `terminal.integrated.copyOnSelection`
+- Enable `terminal.integrated.smoothScrolling`
+- Enable `terminal.integrated.stickyScroll.enabled`
+
 # Windows Terminal
 
 Install the [Windows Terminal] application and configure it for your preferences.
@@ -27,7 +40,7 @@ We recommend this because it hosts shells in tabs like a web browser and support
 
 - Automatically [copy selection to clipboard](https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction#automatically-copy-selection-to-clipboard)
 - [CaskaydiaCove Nerd Font](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#install-a-nerd-font) font face
-  - VS Code can use the "CaskaydiaCove Nerd Font Mono" variant in its terminal with the setting `terminal.integrated.fontFamily`
+  - VS Code can use the `CaskaydiaCove Nerd Font Mono` variant in its terminal with the setting `terminal.integrated.fontFamily`
 
 # PowerShell 7.x
 
@@ -41,6 +54,10 @@ After installing these, apply their usage instructions to the file returned by `
 
 - [Oh My Posh](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#customize-your-powershell-prompt-with-oh-my-posh)
 - [Terminal Icons](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#use-terminal-icons-to-add-missing-folder-or-file-icons)
+
+To use these modules in VS Code, change these settings.
+
+- Set `terminal.integrated.defaultProfile.windows` to `PowerShell`
 
 # ScreenToGif
 
