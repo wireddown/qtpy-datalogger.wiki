@@ -23,11 +23,23 @@ Install the [Windows Terminal] application and configure it for your preferences
 
 We recommend this because it hosts shells in tabs like a web browser and supports typical copy-paste actions.
 
+## Recommended settings
+
+- Automatically [copy selection to clipboard](https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction#automatically-copy-selection-to-clipboard)
+- [CaskaydiaCove Nerd Font](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#install-a-nerd-font) font face
+
 # PowerShell 7.x
 
 Optionally, install [PowerShell 7.4]. This new version is named `pwsh` and installs side-by-side with the system's `powershell` console.
 
 We recommend this because it's the newest and fastest shell for Windows.
+
+## Recommended modules
+
+After installing these, apply their usage instructions to the file returned by `$profile`.
+
+- [Oh My Posh](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#customize-your-powershell-prompt-with-oh-my-posh)
+- [Terminal Icons](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#use-terminal-icons-to-add-missing-folder-or-file-icons)
 
 # ScreenToGif
 
