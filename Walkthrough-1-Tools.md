@@ -10,7 +10,7 @@ This table lists useful VS Code [extensions](https://marketplace.visualstudio.co
 
 | Link | Reason |
 |--|--|
-| [donjayamanne.**git-extension-pack**](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack) | 🔍 View and search file history <br /> 📂 Adds project manager to left-side activity bar |
+| [donjayamanne.**git-extension-pack**] | 🔍 View and search file history <br /> 📂 Adds project manager to left-side activity bar |
 | [ms-python.**python**](https://marketplace.visualstudio.com/items?itemName=ms-python.python) | 🐍 Adds IntelliSense code suggestions and navigation <br /> 🐞 Adds Python debugging and refactoring |
 | [bierner.**github-markdown-preview**](https://marketplace.visualstudio.com/items?itemName=bierner.github-markdown-preview) | 📝 Apply GitHub's style to your markdown files |
 | [charliermarsh.**ruff**](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) | 💅 Lint and format Python code on file-save |
@@ -40,7 +40,7 @@ We recommend this because it hosts shells in tabs like a web browser and support
 
 - Automatically [copy selection to clipboard](https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction#automatically-copy-selection-to-clipboard)
 - [CaskaydiaCove Nerd Font](https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#install-a-nerd-font) font face
-  - VS Code can use the `CaskaydiaCove Nerd Font Mono` variant in its terminal with the setting `terminal.integrated.fontFamily`
+  - To use this font in VS Code, set `terminal.integrated.fontFamily` to `CaskaydiaCove Nerd Font Mono`
 
 # PowerShell 7.x
 
@@ -66,6 +66,7 @@ Optionally, install the [ScreenToGif] application. This tool records both the sc
 We recommend this because its recordings help demonstrate program behavior.
 
 [Visual Studio Code]: https://code.visualstudio.com
+[donjayamanne.**git-extension-pack**]: https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack
 [getting started tutorial]: https://code.visualstudio.com/docs/getstarted/getting-started
 [using git]: https://code.visualstudio.com/docs/sourcecontrol/overview
 [developing Python]: https://code.visualstudio.com/docs/languages/python
