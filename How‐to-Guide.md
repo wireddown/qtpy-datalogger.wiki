@@ -2,7 +2,13 @@
 
 # 🐞 Debug code
 
-# ⬆️ Update dependencies
+# 🔦 Get code history
+
+# 📦 Update dependencies
+
+# ✨ Update version
+
+# 🚀 Release
 
 # ▶️ Manage GitHub Actions
 
