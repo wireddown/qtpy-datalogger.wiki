@@ -1,14 +1,14 @@
-# Run tests
+# 🧪 Run tests
 
-# Debug code
+# 🐞 Debug code
 
-# Run analyzers
+# 🔬 Run analyzers
 
-# Fix analyzer errors
+# 🔧 Fix analyzer errors
 
-# Update dependencies
+# ⬆️ Update dependencies
 
-# Manage GitHub Actions
+# ▶️ Manage GitHub Actions
 
 ## Creating a new workflow
 
