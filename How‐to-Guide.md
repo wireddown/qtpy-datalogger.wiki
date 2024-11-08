@@ -1,4 +1,4 @@
-# 🧪 Run tests
+# 🧪 Add a test
 
 # 🐞 Debug code
 
