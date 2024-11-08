@@ -68,7 +68,7 @@ git log -G "search string"
 
 # 📦 Update dependencies
 
-This project uses the [dependabot action] to regularly update dependencies on a schedule.
+This project uses the [Dependabot action] to regularly update dependencies on a schedule.
 
 To update dependencies on-demand, [use `poetry update`].
 
@@ -130,6 +130,7 @@ poetry version major
 
 - [Hello GitHub Actions]: Learn how to create workflow files, trigger workflows, and find workflow logs
 - [Test with Actions]: Learn how to create a workflow that runs tests and produces test reports
+- [Secure your repository's supply chain]: Learn how to enable Dependabot security and version updates
 
 
 ["Arrange, Act, Assert, Cleanup" pattern]: https://docs.pytest.org/en/stable/explanation/anatomy.html
@@ -148,7 +149,7 @@ poetry version major
 
 [use `git log`]: https://git-scm.com/docs/git-log
 
-[dependabot action]: ../Project-Workflows#dependabot-updates
+[Dependabot action]: ../Project-Workflows#dependabot-updates
 [use `poetry update`]: https://python-poetry.org/docs/cli/#update
 [use `poetry version`]: https://python-poetry.org/docs/cli/#version
 [Semantic versioning]: https://semver.org/
@@ -163,3 +164,4 @@ poetry version major
 
 [Hello GitHub Actions]: https://github.com/skills/hello-github-actions
 [Test with Actions]: https://github.com/skills/test-with-actions
+[Secure your repository's supply chain]: https://github.com/skills/secure-repository-supply-chain
