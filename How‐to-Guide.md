@@ -2,6 +2,13 @@
 
 # 🐞 Debug code
 
+In VS Code, [debug settings] are configured in `.vscode/launch.json`, and the project has one defined already that launches the `qtpy_datalogger` program.
+Modify or add new configurations to suit the debugging situation.
+
+1. To start debugging, [set a breakpoint] in the code and press `F5`.
+1. Once the debugger reaches the breakpoint, [use the debug actions] to execute the code line-by-line and [inspect variables].
+1. To experiment with live data, [use the debug console] to create new variables and evaluate expressions.
+
 # 🔦 Search code history
 
 In VS Code, use these commands to trace file and line history.
@@ -91,6 +98,13 @@ poetry version major
 
 - [Hello GitHub Actions]: Learn how to create workflow files, trigger workflows, and find workflow logs
 - [Test with Actions]: Learn how to create a workflow that runs tests and produces test reports
+
+
+[debug settings]: https://code.visualstudio.com/docs/python/debugging#_set-configuration-options
+[set a breakpoint]: https://code.visualstudio.com/docs/editor/debugging#_breakpoints
+[use the debug actions]: https://code.visualstudio.com/docs/editor/debugging#_debug-actions
+[inspect variables]: https://code.visualstudio.com/docs/editor/debugging#_data-inspection
+[use the debug console]: https://code.visualstudio.com/docs/editor/debugging#_debug-console-repl
 
 [use `git log`]: https://git-scm.com/docs/git-log
 
