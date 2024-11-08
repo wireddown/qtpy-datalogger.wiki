@@ -53,10 +53,10 @@ This workflow automatically runs in two situations:
 1. the scheduled run executes and queries for new versions
 
 Its purpose is to minimize this project's exposure to vulnerabilities, regularly keep dependencies up to date, and detect new incompatibilities.
-When GitHub runs this action, its automated account, dependabot, opens a [new pull request with the upgraded dependency version].
+When GitHub runs this action, its automated account, Dependabot, opens a [new pull request with the upgraded dependency version].
 
 Design notes
-- Because this is a `poetry` Python package, we [configure dependabot] to use the `pip` package ecosystem.
+- Because this is a `poetry` Python package, we [configure Dependabot] to use the `pip` package ecosystem.
 
 [collaborating with pull requests]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests
 [Respond to feedback]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/incorporating-feedback-in-your-pull-request
@@ -72,4 +72,4 @@ Design notes
 
 [Dependabot Updates]: https://github.com/wireddown/qt-py-s3-daq-app/actions/workflows/dependabot/dependabot-updates
 [new pull request with the upgraded dependency version]: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/about-dependabot-version-updates
-[configure dependabot]: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+[configure Dependabot]: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
