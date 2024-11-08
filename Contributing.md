@@ -12,7 +12,7 @@
 
 ## Do once
 
-ℹ️ If these tools and commands are not on your system, go to the section [First time setup](#First-time-setup) at the bottom.
+ℹ️ If these tools and commands are not on your system, go to the section [First time setup](#-first-time-setup) at the bottom.
 
 **Install and configure tools**
 
