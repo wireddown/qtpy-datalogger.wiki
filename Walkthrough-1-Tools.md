@@ -1,4 +1,4 @@
-# Visual Studio Code
+# 💻 Visual Studio Code
 
 Install the [Visual Studio Code] text editor and review the [getting started tutorial]. There are also guides for [using git] and for [developing Python].
 
@@ -30,7 +30,7 @@ This table lists useful [VS Code extensions] for this project.
 - Enable `terminal.integrated.smoothScrolling`
 - Enable `terminal.integrated.stickyScroll.enabled`
 
-# Windows Terminal
+# ⌨️ Windows Terminal
 
 Install the [Windows Terminal] application and configure it for your preferences.
 
@@ -42,7 +42,7 @@ We recommend this because it hosts shells in tabs like a web browser and support
 - [CaskaydiaCove Nerd Font] font face
   - To use this font in VS Code, set `terminal.integrated.fontFamily` to `CaskaydiaCove Nerd Font Mono`
 
-# PowerShell 7.x
+# ⚡ PowerShell 7.x
 
 Optionally, install [PowerShell 7.4]. This new version is named `pwsh` and installs side-by-side with the system's `powershell` console.
 
@@ -59,7 +59,7 @@ To use these modules in VS Code, change these settings.
 
 - Set `terminal.integrated.defaultProfile.windows` to `PowerShell`
 
-# ScreenToGif
+# 🎥 ScreenToGif
 
 Optionally, install the [ScreenToGif] application. This tool records both the screen and mouse clicks.
 
