@@ -44,4 +44,7 @@ poetry show
 
 # Show the packages used by poetry itself
 poetry self show
+
+# Show VS Code extension information
+code --list-extensions --show-versions
 ```
