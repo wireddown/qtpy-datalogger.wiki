@@ -5,9 +5,18 @@
 In VS Code, [debug settings] are configured in `.vscode/launch.json`, and the project has one defined already that launches the `qtpy_datalogger` program.
 Modify or add new configurations to suit the debugging situation.
 
-1. To start debugging, [set a breakpoint] in the code and press `F5`.
-1. Once the debugger reaches the breakpoint, [use the debug actions] to execute the code line-by-line and [inspect variables].
-1. To experiment with live data, [use the debug console] to create new variables and evaluate expressions.
+1. To start debugging the **code**
+   - [set a breakpoint] where you want the debugger to pause the program
+   - then press `F5` to launch the debugger
+1. To start debugging a **test**
+   - switch to [the Test Explorer view]
+   - set a breakpoint in the test code
+   - click the Debug button.
+1. Once the debugger reaches the breakpoint
+   - [use the debug actions] to execute the code line-by-line
+   - use the Debug and Run view to [inspect variables]
+1. To experiment with live data while the program is paused
+   - [use the debug console] to create new variables and evaluate expressions
 
 # 🔦 Search code history
 
@@ -102,6 +111,7 @@ poetry version major
 
 [debug settings]: https://code.visualstudio.com/docs/python/debugging#_set-configuration-options
 [set a breakpoint]: https://code.visualstudio.com/docs/editor/debugging#_breakpoints
+[the Test Explorer view]: https://code.visualstudio.com/docs/editor/testing#_automatic-test-discovery-in-test-explorer
 [use the debug actions]: https://code.visualstudio.com/docs/editor/debugging#_debug-actions
 [inspect variables]: https://code.visualstudio.com/docs/editor/debugging#_data-inspection
 [use the debug console]: https://code.visualstudio.com/docs/editor/debugging#_debug-console-repl
