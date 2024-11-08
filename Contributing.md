@@ -1,4 +1,4 @@
-# Setup
+# 🏠 Setup
 
 - Requirements
   - git
@@ -67,7 +67,7 @@ poe fix
 
 ## QT Py dev loop
 
-# Reference documentation
+# 📚 Reference documentation
 
 | Name          | Purpose | Link |
 |---------------|---------|------|
@@ -82,11 +82,11 @@ poe fix
 | **click**     | 📦 Dependency package | https://click.palletsprojects.com/en/8.1.x/ |
 | **circup**    | 🤖 QT Py tool | https://github.com/adafruit/circup?tab=readme-ov-file#usage |
 
-# Pull requests and Issues
+# 🖖 Pull requests and Issues
 
 See the sections under the [Project Workflows](Project-Workflows) page for outlines.
 
-# First time setup
+# 🌱 First time setup
 
 If the tools and commands referenced above are not on your system, follow the instructions in these walkthroughs to install and configure them.
 
