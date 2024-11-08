@@ -149,16 +149,99 @@ poetry self show plugins
 
 # Testing
 
+This project focuses on writing and running tests that exercise entire features or single functions.
+As bugs are fixed, we add tests that confirm the bug remains fixed.
+
+## Acceptance testing
+
+Acceptance tests validate a use-case or workflow for a feature.
+They determine whether a user would find the behavior of the code _acceptable_.
+
+## Unit testing
+
+Unit tests validate the outcome from running a function.
+They determine whether the code returns the correct output for the specified input.
+Input values may be purposefully incorrect or inapplicable to validate that the code correctly handles error cases.
+
+## pytest
+
+We use the [tool `pytest`] to run all of the project's tests.
+
+```pwsh
+# Run the tests
+pytest
+
+# Print more information about failures
+pytest --verbose
+```
+
 # Analyzers
+
+This project focuses on writing readable and unsurprising code.
+We run format, structure, and type analysis tools to identify code that doesn't match Python convention.
 
 ## ruff
 
+We use the [tool `ruff`] to check and fix [format] and [structure] problems.
+
+**Analyze**
+
+```pwsh
+# Find differences from Python convention
+ruff check
+
+# Find white space and line length problems
+ruff format --diff
+
+# Show an explanation and examples for a violation
+ruff rule Z123
+
+# Pipe to the tool 'mdv' to format the explanation
+ruff rule Z123 | mdv -
+```
+
+**Fix**
+
+```pwsh
+# Fix differences from Python convention
+ruff check --fix
+
+# Apply formatting rules
+ruff format
+```
+
 ## pyright
+
+We use the [tool `pyright`] to check that functions accept and return [compatible types and variables].
+
+**Analyze**
+
+```pwsh
+# Find incompatible or incorrect uses of variables and classes
+pyright
+```
+
+**Fix**
+
+Fixes are made by hand because `pyright` does not have a fix option.
+However, the Python extension in VS Code can identify these problems and often has suggested fixes.
+
+# poe
+
+
 
 [Three python tools to rule them all]: https://diegoquintanav.github.io/poetry-primer.html
 [Python Virtual Environments: A Primer]: https://realpython.com/python-virtual-environments-a-primer/
+
 [install **pyenv-win**]: https://pyenv-win.github.io/pyenv-win/docs/installation.html#powershell
 [use `pyenv`]: https://pyenv-win.github.io/pyenv-win/#usage
 [install **pipx**]: https://pipx.pypa.io/stable/installation/#on-windows
 [install **poetry**]: https://python-poetry.org/docs/#installing-with-pipx
 [install **poethepoet**]: https://poethepoet.natn.io/installation.html
+
+[tool `pytest`]: https://docs.pytest.org/en/stable/
+[tool `ruff`]: https://docs.astral.sh/ruff/
+[structure]: https://docs.astral.sh/ruff/linter/
+[format]: https://docs.astral.sh/ruff/formatter/
+[tool `pyright`]: https://microsoft.github.io/pyright/#/type-concepts
+[compatible types and variables]: https://microsoft.github.io/pyright/#/features
