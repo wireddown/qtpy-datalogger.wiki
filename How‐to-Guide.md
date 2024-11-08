@@ -2,7 +2,30 @@
 
 # 🐞 Debug code
 
-# 🔦 Get code history
+# 🔦 Search code history
+
+In VS Code, use these commands to trace file and line history.
+Open the command input with `Ctrl + Shift + P`.
+- **Git: View History** -- show every commit for the entire repository
+- **Git: View File History** -- show the commits that changed the selected file
+- **Git: View Line History** -- show the commits that changed the selected line
+- **GitLens: Show Commit Graph** -- show an illustration of the branches and their history
+
+On the command line, [use `git log`] to search and show history.
+
+```pwsh
+# Show the most recent 5 commit messages
+git log --oneline --max-count 5
+
+# Search the commit messages for a string
+git log --grep "search string"
+
+# Show the line changes for the most recent commit
+git log --patch --max-count 1
+
+# Search the line changes for a string
+git log -G "search string"
+```
 
 # 📦 Update dependencies
 
@@ -69,6 +92,7 @@ poetry version major
 - [Hello GitHub Actions]: Learn how to create workflow files, trigger workflows, and find workflow logs
 - [Test with Actions]: Learn how to create a workflow that runs tests and produces test reports
 
+[use `git log`]: https://git-scm.com/docs/git-log
 
 [dependabot action]: ../Project-Workflows#dependabot-updates
 [use `poetry update`]: https://python-poetry.org/docs/cli/#update
