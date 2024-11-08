@@ -84,7 +84,7 @@ poe fix
 
 # Pull requests and Issues
 
-See the sections under the [Workflows](Workflows) page for outlines.
+See the sections under the [Project Workflows](Project Workflows) page for outlines.
 
 # First time setup
 
