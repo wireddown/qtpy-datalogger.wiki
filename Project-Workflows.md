@@ -1,4 +1,4 @@
-# Code changes
+# 🚥 Code changes
 
 ## Open a pull request
 
@@ -17,7 +17,7 @@ Follow the GitHub flow for [reviewing pull requests].
 1. Add feedback or ask questions
 1. [Approve the PR] when you're satisfied with the proposed changes
 
-# Issues
+# 🐞 Issues
 
 ## Triage new bugs
 
@@ -32,7 +32,7 @@ Follow the GitHub flow for [using issues].
 1. Add notes to the issue as you make progress
 1. Open a PR with the proposed fixes
 
-# Actions
+# ▶️ Actions
 
 ## [Run Tests and Analyzers]
 
