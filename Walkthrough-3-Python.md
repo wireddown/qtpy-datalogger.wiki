@@ -175,6 +175,9 @@ pytest
 pytest --verbose
 ```
 
+VS Code automatically [discovers the tests] for this project and lists them in the testing side panel.
+In this view, you can also run tests and debug them.
+
 # 🔬 Analyzers
 
 This project focuses on writing readable and unsurprising code.
@@ -209,6 +212,8 @@ ruff check --fix
 # Apply formatting rules
 ruff format
 ```
+
+The Python extension in VS Code can identify these problems and often has suggested fixes.
 
 ## pyright
 
@@ -252,6 +257,7 @@ poe fix
 [install **poethepoet**]: https://poethepoet.natn.io/installation.html
 
 [tool `pytest`]: https://docs.pytest.org/en/stable/
+[discovers the tests]: https://code.visualstudio.com/docs/python/testing#_test-discovery
 [tool `ruff`]: https://docs.astral.sh/ruff/
 [structure]: https://docs.astral.sh/ruff/linter/
 [format]: https://docs.astral.sh/ruff/formatter/
