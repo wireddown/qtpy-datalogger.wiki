@@ -15,7 +15,7 @@
 1. Create a branch
 1. Create a new yml file in the `.github\workflows` folder
 1. Define the workflow in the yml file
-1. Push your branch
+1. Publish your branch
 1. Perform an action that triggers the workflow
    - For example, if the workflow uses `on: pull_reqeust`, then create a pull request to cause GitHub to run the workflow
 
