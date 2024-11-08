@@ -9,9 +9,9 @@ Any file or function name that starts with `test_` is categorized as a test.
 1. Define a new function whose name starts with `test_` in a test file
    - Example: `def test_import_as_module():`
 1. Write the test function using the ["Arrange, Act, Assert, Cleanup" pattern]
-   - Arrange the inputs and state such that the test case is testable
+   - Arrange the inputs and program state such that the test case is testable
    - Call the code that needs to be tested
-   - [Check the results] against the expected outcome
+   - [Check the results] against the expected outcome with an `assert` statement
    - Undo any preparation from the first step
 
 The **Arrange** step of a test usually requires controlled and repeatable input values.
@@ -34,7 +34,7 @@ Modify or add new configurations to suit the debugging situation.
 1. To start debugging a **test**
    - Switch to [the Test Explorer view]
    - Set a breakpoint in the test code
-   - Click the Debug button.
+   - Click the Debug button
 1. Once the debugger reaches the breakpoint
    - [Use the debug actions] to execute the code line-by-line
    - Use the Debug and Run view to [inspect variables]
@@ -53,7 +53,7 @@ Open the command input with `Ctrl + Shift + P`.
 On the command line, [use `git log`] to search and show history.
 
 ```pwsh
-# Show the most recent 5 commit messages
+# Show the five most recent commit messages
 git log --oneline --max-count 5
 
 # Search the commit messages for a string
