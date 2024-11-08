@@ -1,22 +1,45 @@
 # 🧪 Add a test
 
+This project uses `pytest` to discover, run, and report tests.
+`pytest` discovers tests using folder names, file names, and function names.
+Any file or function name that starts with `test_` is categorized as a test.
+
+1. Add a new file whose name starts with `test_` in the `tests` folder
+   - Example: `test_console.py`
+1. Define a new function whose name starts with `test_` in a test file
+   - Example: `def test_import_as_module():`
+1. Write the test function using the ["Arrange, Act, Assert, Cleanup" pattern]
+   - Arrange the inputs and state such that the test case is testable
+   - Call the code that needs to be tested
+   - [Check the results] against the expected outcome
+   - Undo any preparation from the first step
+
+The **Arrange** step of a test usually requires controlled and repeatable input values.
+`pytest` offers two ways to provide this kind of input to test cases.
+- [pytest fixtures]
+  - Example: `capsys` is a fixture in `test_run_as_module(capsys)` in `test_main.py`
+- [pytest parameters]
+  - Example: `test_verbosity_truth_table(...)` uses parameters in `test_console.py`
+
+For more details and examples, see the `pytest` [How-to guides] and the [intro-to-pytest] GitHub tutorial series.
+
 # 🐞 Debug code
 
 In VS Code, [debug settings] are configured in `.vscode/launch.json`, and the project has one defined already that launches the `qtpy_datalogger` program.
 Modify or add new configurations to suit the debugging situation.
 
 1. To start debugging the **code**
-   - [set a breakpoint] where you want the debugger to pause the program
-   - then press `F5` to launch the debugger
+   - [Set a breakpoint] where you want the debugger to pause the program
+   - Press `F5` to launch the debugger
 1. To start debugging a **test**
-   - switch to [the Test Explorer view]
-   - set a breakpoint in the test code
-   - click the Debug button.
+   - Switch to [the Test Explorer view]
+   - Set a breakpoint in the test code
+   - Click the Debug button.
 1. Once the debugger reaches the breakpoint
-   - [use the debug actions] to execute the code line-by-line
-   - use the Debug and Run view to [inspect variables]
+   - [Use the debug actions] to execute the code line-by-line
+   - Use the Debug and Run view to [inspect variables]
 1. To experiment with live data while the program is paused
-   - [use the debug console] to create new variables and evaluate expressions
+   - [Use the debug console] to create new variables and evaluate expressions
 
 # 🔦 Search code history
 
@@ -109,12 +132,19 @@ poetry version major
 - [Test with Actions]: Learn how to create a workflow that runs tests and produces test reports
 
 
+["Arrange, Act, Assert, Cleanup" pattern]: https://docs.pytest.org/en/stable/explanation/anatomy.html
+[Check the results]: https://docs.pytest.org/en/stable/how-to/assert.html
+[pytest fixtures]: https://docs.pytest.org/en/stable/how-to/fixtures.html
+[pytest parameters]: https://docs.pytest.org/en/stable/how-to/parametrize.html
+[How-to guides]: https://docs.pytest.org/en/stable/how-to/index.html
+[intro-to-pytest]: https://github.com/pluralsight/intro-to-pytest/blob/master/README.md
+
 [debug settings]: https://code.visualstudio.com/docs/python/debugging#_set-configuration-options
-[set a breakpoint]: https://code.visualstudio.com/docs/editor/debugging#_breakpoints
+[Set a breakpoint]: https://code.visualstudio.com/docs/editor/debugging#_breakpoints
 [the Test Explorer view]: https://code.visualstudio.com/docs/editor/testing#_automatic-test-discovery-in-test-explorer
-[use the debug actions]: https://code.visualstudio.com/docs/editor/debugging#_debug-actions
+[Use the debug actions]: https://code.visualstudio.com/docs/editor/debugging#_debug-actions
 [inspect variables]: https://code.visualstudio.com/docs/editor/debugging#_data-inspection
-[use the debug console]: https://code.visualstudio.com/docs/editor/debugging#_debug-console-repl
+[Use the debug console]: https://code.visualstudio.com/docs/editor/debugging#_debug-console-repl
 
 [use `git log`]: https://git-scm.com/docs/git-log
 
