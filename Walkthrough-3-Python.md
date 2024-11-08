@@ -228,7 +228,19 @@ However, the Python extension in VS Code can identify these problems and often h
 
 # poe
 
+The [tool `poe`] is optional, but it makes running the tests and analyzers easier because we defined [sequence tasks] that call `pytest`, `ruff`, and `pyright` according to their purpose.
 
+
+```pwsh
+# Run 'pytest'
+poe test
+
+# Run 'ruff check' then 'ruff format --diff' then 'pyright --dependencies'
+poe lint
+
+# Run 'ruff check --fix' then 'ruff format'
+poe fix
+```
 
 [Three python tools to rule them all]: https://diegoquintanav.github.io/poetry-primer.html
 [Python Virtual Environments: A Primer]: https://realpython.com/python-virtual-environments-a-primer/
@@ -245,3 +257,6 @@ However, the Python extension in VS Code can identify these problems and often h
 [format]: https://docs.astral.sh/ruff/formatter/
 [tool `pyright`]: https://microsoft.github.io/pyright/#/type-concepts
 [compatible types and variables]: https://microsoft.github.io/pyright/#/features
+
+[tool `poe`]: https://poethepoet.natn.io/index.html
+[sequence tasks]: https://poethepoet.natn.io/tasks/task_types/sequence.html
