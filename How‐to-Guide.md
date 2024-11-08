@@ -20,6 +20,27 @@ poetry update ruff
 
 # ✨ Update version
 
+This project uses [Semantic versioning], with three version fields: `Major.Minor.Patch`.
+- We increment the `Patch` number for **bug fixes**.
+- We increment the `Minor` number for **new features**.
+- We increment the `Major` number for **API changes**.
+
+To update the version of the project, [use `poetry version`].
+
+```pwsh
+# Show the current version
+poetry version
+
+# Increment the version's patch number: 4.1.1 becomes 4.1.2
+poetry version patch
+
+# Increment the version's minor number: 4.1.1 becomes 4.2.0
+poetry version minor
+
+# Increment the version's major number: 4.1.1 becomes 5.0.0
+poetry version major
+```
+
 # 🚀 Release
 
 # ▶️ Manage GitHub Actions
@@ -49,8 +70,10 @@ poetry update ruff
 - [Test with Actions]: Learn how to create a workflow that runs tests and produces test reports
 
 
-[dependabot action]: Project-Workflows#dependabot-updates
+[dependabot action]: ../Project-Workflows#dependabot-updates
 [use `poetry update`]: https://python-poetry.org/docs/cli/#update
+[use `poetry version`]: https://python-poetry.org/docs/cli/#version
+[Semantic versioning]: https://semver.org/
 
 [Events that trigger workflows]: https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows
 [Evaluate expressions in workflows and actions]: https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/evaluate-expressions-in-workflows-and-actions
