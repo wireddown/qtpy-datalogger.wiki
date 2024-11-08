@@ -175,7 +175,7 @@ pytest
 pytest --verbose
 ```
 
-VS Code automatically [discovers the tests] for this project and lists them in the testing side panel.
+The Python extension in VS Code automatically [discovers the tests] for this project and lists them in the testing side panel.
 In this view, you can also run tests and debug them.
 
 # 🔬 Analyzers
