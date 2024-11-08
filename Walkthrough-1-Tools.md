@@ -58,6 +58,7 @@ After installing these, apply their usage instructions to the file returned by `
 To use these modules in VS Code, change these settings.
 
 - Set `terminal.integrated.defaultProfile.windows` to `PowerShell`
+- Apply the same changes to the VS Code profile returned by `$profile`
 
 # 🎥 ScreenToGif
 
