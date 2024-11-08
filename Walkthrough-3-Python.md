@@ -233,7 +233,7 @@ However, the Python extension in VS Code can identify these problems and often h
 
 # 🦾 poe
 
-The [tool `poe`] is optional, but it makes running the tests and analyzers easier because we defined [sequence tasks] that call `pytest`, `ruff`, and `pyright` according to their purpose.
+The [tool `poe`] is optional, but it makes running the tests and analyzers easier because we use [sequence tasks] that call `pytest`, `ruff`, and `pyright` according to their purpose.
 
 
 ```pwsh
