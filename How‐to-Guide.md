@@ -8,4 +8,40 @@
 
 # Update dependencies
 
-# Manage GitHub workflows
+# Manage GitHub Actions
+
+## Creating a new workflow
+
+1. Create a branch
+1. Create a new yml file in the `.github\workflows` folder
+1. Define the workflow in the yml file
+1. Push your branch
+1. Perform an action that triggers the workflow
+   - For example, if the workflow uses `on: pull_reqeust`, then create a pull request to cause GitHub to run the workflow
+
+## Resources
+
+- [Events that trigger workflows]: configure your workflows to run when specific activity on GitHub happens
+- [Evaluate expressions in workflows and actions]: use variables and functions to make decisions in a workflow
+- [Workflow contexts]: use runtime information from the workflow's jobs, steps, and environments
+- [Workflow syntax for GitHub Actions]: keywords and values that can be used to define your workflow
+- [Use cases and examples]: read explanations of common workflows tasks and features
+- [awesome-actions]: a curated list of awesome actions to use on GitHub
+- [Troubleshooting]: tools and logging options you can use to identify problems
+
+## Practical exercises
+
+- [Hello GitHub Actions]: Learn how to create workflow files, trigger workflows, and find workflow logs
+- [Test with Actions]: Learn how to create a workflow that runs tests and produces test reports
+
+
+[Events that trigger workflows]: https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows
+[Evaluate expressions in workflows and actions]: https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/evaluate-expressions-in-workflows-and-actions
+[Workflow contexts]: https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/accessing-contextual-information-about-workflow-runs
+[Workflow syntax for GitHub Actions]: https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions
+[Use cases and examples]: https://docs.github.com/en/actions/use-cases-and-examples
+[awesome-actions]: https://github.com/sdras/awesome-actions/blob/main/README.md
+[Troubleshooting]: https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/troubleshooting-workflows
+
+[Hello GitHub Actions]: https://github.com/skills/hello-github-actions
+[Test with Actions]: https://github.com/skills/test-with-actions
