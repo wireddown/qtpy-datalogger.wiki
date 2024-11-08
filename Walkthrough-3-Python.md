@@ -1,4 +1,4 @@
-# Installation
+# 🐍 Installation
 
 Order is important because each program uses a previous one.
 
@@ -147,7 +147,7 @@ Confirm that `poetry` can use `poe`
 poetry self show plugins
 ```
 
-# Testing
+# 🧪 Testing
 
 This project focuses on writing and running tests that exercise entire features or single functions.
 As bugs are fixed, we add tests that confirm the bug remains fixed.
@@ -175,7 +175,7 @@ pytest
 pytest --verbose
 ```
 
-# Analyzers
+# 🔬 Analyzers
 
 This project focuses on writing readable and unsurprising code.
 We run format, structure, and type analysis tools to identify code that doesn't match Python convention.
@@ -226,7 +226,7 @@ pyright
 Fixes are made by hand because `pyright` does not have a fix option.
 However, the Python extension in VS Code can identify these problems and often has suggested fixes.
 
-# poe
+# 🦾 poe
 
 The [tool `poe`] is optional, but it makes running the tests and analyzers easier because we defined [sequence tasks] that call `pytest`, `ruff`, and `pyright` according to their purpose.
 
