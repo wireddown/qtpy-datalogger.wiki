@@ -6,6 +6,18 @@
 
 # 📦 Update dependencies
 
+This project uses the [dependabot action] to regularly update dependencies on a schedule.
+
+To update dependencies on-demand, [use `poetry update`].
+
+```pwsh
+# Update all dependencies
+poetry update
+
+# Update dependencies by name
+poetry update ruff
+```
+
 # ✨ Update version
 
 # 🚀 Release
@@ -36,6 +48,9 @@
 - [Hello GitHub Actions]: Learn how to create workflow files, trigger workflows, and find workflow logs
 - [Test with Actions]: Learn how to create a workflow that runs tests and produces test reports
 
+
+[dependabot action]: Project-Workflows#dependabot-updates
+[use `poetry update`]: https://python-poetry.org/docs/cli/#update
 
 [Events that trigger workflows]: https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows
 [Evaluate expressions in workflows and actions]: https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/evaluate-expressions-in-workflows-and-actions
