@@ -2,17 +2,17 @@ _Welcome to the wiki for **QT Py S3 DAQ App**_
 
 # 🤔 Feedback and improvements
 
-Please [create an issue] to ask a question or add a suggestion for improving the wiki.
+Please [create a wiki request] to ask a question or add a suggestion for improving the wiki.
 
 # 🛟 Help
 
-If you're having problems running the program or setting up your computer, please [create an issue].
+If you're having problems running the program or setting up your computer, please [create a help request].
 
 Go to the [Troubleshooting] page to see how to gather information from your computer.
 
 # 🐞 Bugs
 
-If you're encountering incorrect behavior, please [create an issue].
+If you're encountering incorrect behavior, please [create a bug report].
 
 If you want to fix a bug, thank you for your effort 🙇
 Please see [Project Workflows] for next steps.
@@ -39,7 +39,9 @@ If you're new to GitHub or want a crash course, we recommend this reading order
 1. [How-to Guide]
 
 
-[create an issue]: ../issues/new/choose
+[create a wiki request]: ../issues/new/choose
+[create a help request]: ../issues/new/choose
+[create a bug report]: ../issues/new/choose
 [Troubleshooting]: Troubleshooting
 [Contributing]: Contributing
 [Project Workflows]: Project-Workflows
