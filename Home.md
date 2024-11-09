@@ -39,13 +39,13 @@ If you're new to GitHub or want a crash course, we recommend this reading order
 1. [How-to Guide]
 
 
-[create an issue]: ../../issues/new/choose
-[Troubleshooting]: ../Troubleshooting
-[Contributing]: ../Contributing
-[Project Workflows]: ../Project-Workflows
-[How-to Guide]: ../How‐to-Guide
+[create an issue]: ../issues/new/choose
+[Troubleshooting]: Troubleshooting
+[Contributing]: Contributing
+[Project Workflows]: Project-Workflows
+[How-to Guide]: How‐to-Guide
 
-[Walkthrough 1 Tools]: ../Walkthrough-1-Tools
-[Walkthrough 2 Git]: ../Walkthrough-2-Git
-[Walkthrough 3 Python]: ../Walkthrough-3-Python
-[Walkthrough 4 QT Py]: ../Walkthrough-4-QT-Py
+[Walkthrough 1 Tools]: Walkthrough-1-Tools
+[Walkthrough 2 Git]: Walkthrough-2-Git
+[Walkthrough 3 Python]: Walkthrough-3-Python
+[Walkthrough 4 QT Py]: Walkthrough-4-QT-Py
