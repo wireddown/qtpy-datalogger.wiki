@@ -68,7 +68,7 @@ git log -G "search string"
 
 # 📦 Update dependencies
 
-This project uses the [Dependabot action] to regularly update dependencies on a schedule.
+This project uses the [Dependabot Updates workflow] to regularly update dependencies on a schedule.
 
 To update dependencies on-demand, [use `poetry update`].
 
@@ -149,7 +149,7 @@ poetry version major
 
 [use `git log`]: https://git-scm.com/docs/git-log
 
-[Dependabot action]: ../Project-Workflows#dependabot-updates
+[Dependabot Updates workflow]: ../Project-Workflows#dependabot-updates
 [use `poetry update`]: https://python-poetry.org/docs/cli/#update
 [use `poetry version`]: https://python-poetry.org/docs/cli/#version
 [Semantic versioning]: https://semver.org/
