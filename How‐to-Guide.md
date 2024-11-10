@@ -25,6 +25,12 @@ For more details and examples, see the `pytest` [How-to guides] and the [intro-t
 
 # 🐞 Debug code
 
+The two most effective ways to understand and examine a program's behavior are
+- pausing the program and inspecting or changing live data
+- tracing the program's execution and tracking its function calls
+
+**Pause and inspect**
+
 In VS Code, [debug settings] are configured in `.vscode/launch.json`, and the project has one defined already that launches the `qtpy_datalogger` program.
 Modify or add new configurations to suit the debugging situation.
 
@@ -40,6 +46,24 @@ Modify or add new configurations to suit the debugging situation.
    - Use the Debug and Run view to [inspect variables]
 1. To experiment with live data while the program is paused
    - [Use the debug console] to create new variables and evaluate expressions
+
+**Run and trace**
+
+Rather than running the program in the debugger, you can also run the program normally and enable `--verbose` messages.
+With `--verbose` enabled, the logging subsystem prints both timing information and the `_logger.debug()` messages in the code.
+
+This approach is useful when you want to see which functions the code uses and which ones are slow.
+Add more `_logger.debug()` messages to show variable information or which code branches the code takes.
+
+```pwsh
+# Enable debug messages and timing information
+qtpy-datalogger --verbose ...
+```
+
+**Handbook**
+
+The [Python debugging handbook] covers both of these approaches in more detail.
+It also explains common errors and causes as well as how testing and linting help prevent surprising behavior.
 
 # 🔦 Search code history
 
@@ -146,6 +170,7 @@ poetry version major
 [Use the debug actions]: https://code.visualstudio.com/docs/editor/debugging#_debug-actions
 [inspect variables]: https://code.visualstudio.com/docs/editor/debugging#_data-inspection
 [Use the debug console]: https://code.visualstudio.com/docs/editor/debugging#_debug-console-repl
+[Python debugging handbook]: https://www.freecodecamp.org/news/python-debugging-handbook/
 
 [use `git log`]: https://git-scm.com/docs/git-log
 
