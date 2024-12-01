@@ -49,6 +49,15 @@ poetry check
 ## PC dev loop
 
 ```pwsh
+# Get upstream changes
+git pull
+
+# Replay your changes on the new main
+git rebase
+
+# Install dependency updates 
+poetry install
+
 # Enter the virtual environment
 poetry shell
 
