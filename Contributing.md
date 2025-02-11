@@ -88,8 +88,9 @@ poe fix
 | **pytest**    | 🧪 Test runner | https://docs.pytest.org/en/stable/ |
 | **ruff**      | 🔬 Code analyzer | https://docs.astral.sh/ruff/ |
 | **pyright**   | 🔬 Code analyzer | https://microsoft.github.io/pyright |
-| **click**     | 📦 Dependency package | https://click.palletsprojects.com/en/8.1.x/ |
+| **click**     | ⌨️ Command line interface | https://click.palletsprojects.com/en/8.1.x/ |
 | **circup**    | 🤖 QT Py tool | https://github.com/adafruit/circup?tab=readme-ov-file#usage |
+| **wmi**       | 💾 Windows system inspection | https://timgolden.me.uk/python/wmi/contents.html |
 
 # 🖖 Pull requests and Issues
 
