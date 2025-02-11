@@ -81,16 +81,26 @@ poe fix
 | Name          | Purpose | Link |
 |---------------|---------|------|
 | **Python**    | 🐍 Language | https://docs.python.org/3/ |
-| **pyenv-win** | ⚙️ Core tool | https://pyenv-win.github.io/pyenv-win/ |
-| **pipx**      | ⚙️ Core tool | https://pipx.pypa.io/stable/ |
-| **poetry**    | ⚙️ Core tool | https://python-poetry.org/docs/ |
-| **poe**       | ⚙️ Core tool | https://poethepoet.natn.io/index.html |
-| **pytest**    | 🧪 Test runner | https://docs.pytest.org/en/stable/ |
-| **ruff**      | 🔬 Code analyzer | https://docs.astral.sh/ruff/ |
-| **pyright**   | 🔬 Code analyzer | https://microsoft.github.io/pyright |
-| **click**     | ⌨️ Command line interface | https://click.palletsprojects.com/en/8.1.x/ |
-| **circup**    | 🤖 QT Py tool | https://github.com/adafruit/circup?tab=readme-ov-file#usage |
-| **wmi**       | 💾 Windows system inspection | https://timgolden.me.uk/python/wmi/contents.html |
+| **Host PC**   |  |  |
+| - **pyenv-win** | ⚙️ Core tool | https://pyenv-win.github.io/pyenv-win/ |
+| - **pipx**      | ⚙️ Core tool | https://pipx.pypa.io/stable/ |
+| - **poetry**    | ⚙️ Core tool | https://python-poetry.org/docs/ |
+| - **poe**       | ⚙️ Core tool | https://poethepoet.natn.io/index.html |
+| - **pytest**    | 🧪 Test runner | https://docs.pytest.org/en/stable/ |
+| - **ruff**      | 🔬 Code analyzer | https://docs.astral.sh/ruff/ |
+| - **pyright**   | 🔬 Code analyzer | https://microsoft.github.io/pyright |
+| - **click**     | ⌨️ Command line interface | https://click.palletsprojects.com/en/8.1.x/ |
+| - **pySerial**  | ☎️ Serial port IO | https://pyserial.readthedocs.io/en/stable/pyserial.html |
+| - **wmi**       | 💾 Windows system inspection | https://timgolden.me.uk/python/wmi/contents.html |
+| - **circup**    | 🤖 QT Py tool | https://github.com/adafruit/circup?tab=readme-ov-file#usage |
+| **QT Py ESP32-S3** |  |  |
+| - **Core modules** | 🛠️ Built-in board IO support | https://docs.circuitpython.org/en/stable/shared-bindings/index.html |
+| - **Standard library** | 🛠️ Built-in language support | https://docs.circuitpython.org/en/stable/docs/library/index.html |
+| - **External modules** | 🩺 Sensor and peripheral support | https://docs.circuitpython.org/projects/bundle/en/stable/drivers.html |
+| - **CircuitPython** | 🔰 Getting started guide | https://learn.adafruit.com/welcome-to-circuitpython/overview |
+| - **ASCII**     | 🔠 Binary codes for serial characters | https://ss64.com/ascii.html |
+| - **XTerm**     | ⌨️ Code sequences for terminals | https://invisible-island.net/xterm/ctlseqs/ctlseqs.html |
+
 
 # 🖖 Pull requests and Issues
 
