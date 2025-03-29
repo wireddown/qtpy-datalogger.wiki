@@ -1,9 +1,92 @@
 # Installation
 
+We recommend the [Mosquitto MQTT server] from the Eclipse Foundation.
+
+1. Download the binary exe installer for Windows
+1. Run the installer and select the default options
+
 # Configuration
 
 ## MQTT server
 
+1. Confirm that the server starts automatically
+   - Open `services.msc` from the Windows run menu
+   - Find the entry for `Mosquitto Broker` and confirm the value in the `Startup Type` column shows `Automatic`
+1. Update the server configuration to listen for connections on the conventional MQTT port
+   - Open the [Mosquitto configuration file] in a text editor
+     - `C:\Program Files\mosquitto\mosquitto.conf`
+   - Add these lines to the bottom
+     ```txt
+     listener 1883
+     allow_anonymous true
+     ```
+   - Use `services.msc` to restart the server so that it reloads its settings
+   - When you upgrade the server, the installer replaces the configuration file with a new copy
+     - Update the configuration file like before and restart the server
+
 ## System firewall
 
-# Usage
+Before nodes can connect to the MQTT server, the Windows firewall must allow external connections.
+
+1. Run this command in an Administrator terminal
+   ```pwsh
+   netsh advfirewall firewall add rule name='Mosquitto MQTT: allow inbound on port 1883 from local subnet' program='C:\Program Files\mosquitto\mosquitto.exe' dir=in action=allow service=any description='This rule allows MQTT clients on the local subnet to connect to this host' profile=private localip=any remoteip=localsubnet localport=1883 remoteport=any protocol=tcp interfacetype=any
+   ```
+
+# Command: `qtpy-datalogger server`
+
+## Status
+
+Use the `server` command to get the status of the MQTT broker.
+If there are problems, the command prints warning lines with details.
+
+Example: ✅ running and ready
+
+**`> qtpy-datalogger server`**
+
+```
+INFO     Eclipse Mosquitto MQTT v5/v3.1.1 broker
+INFO            State  Running
+INFO           Status  OK
+INFO          Startup  Auto
+INFO       Executable  C:\Program Files\mosquitto\mosquitto.exe
+INFO           Server  Listening on port 1883
+INFO         Firewall  Open on port 1883
+```
+
+Example: ⚠️ installed, but unconfigured
+
+**`> qtpy-datalogger server`**
+
+```
+WARNING  MQTT broker is not configured to listen for connections!
+WARNING    Update the configuration file to listen on port 1883 and restart the service
+WARNING  All firewall rules for MQTT connections do not allow connections!
+WARNING    Try 'wf.msc' to allow with Administrator privileges
+WARNING  All firewall rules for MQTT connections are disabled!
+WARNING    Try 'wf.msc' to enable with Administrator privileges
+WARNING  This computer's firewall has no rules that support MQTT connections!
+WARNING    Run the following in a terminal with Administrator privileges
+
+INFO     netsh advfirewall firewall add rule name='Mosquitto MQTT: allow inbound on port 1883 from local subnet' program='%ProgramFiles%\mosquitto\mosquitto.exe' dir=in action=allow service=any description='This rule allows MQTT clients on the local subnet to connect to this host' profile=private localip=any remoteip=localsubnet localport=1883 remoteport=any protocol=tcp interfacetype=any
+
+
+INFO     Eclipse Mosquitto MQTT v5/v3.1.1 broker
+INFO            State  Running
+INFO           Status  OK
+INFO          Startup  Auto
+INFO       Executable  C:\Program Files\mosquitto\mosquitto.exe
+WARNING        Server  Unconfigured
+WARNING      Firewall  Unconfigured
+```
+
+## Observe
+
+Use the `server --observe` command to capture and print all messages sent to the `qtpy/#` topic tree.
+
+## Publish
+
+Use the `server --publish TOPIC MESSAGE` command to send a string message to a topic.
+
+[Mosquitto MQTT server]: https://mosquitto.org/download/
+[Mosquitto configuration file]: https://mosquitto.org/man/mosquitto-conf-5.html
