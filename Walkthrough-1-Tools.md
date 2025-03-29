@@ -42,9 +42,9 @@ We recommend this because it hosts shells in tabs like a web browser and support
 - [CaskaydiaCove Nerd Font] font face
   - To use this font in VS Code, set `terminal.integrated.fontFamily` to `CaskaydiaCove Nerd Font Mono`
 
-# ⚡ PowerShell 7.x
+# ⚡ PowerShell
 
-Optionally, install [PowerShell 7.4]. This new version is named `pwsh` and installs side-by-side with the system's `powershell` console.
+Optionally, install [PowerShell]. This new version is named `pwsh` and installs side-by-side with the system's `powershell` console.
 
 We recommend this because it's the newest and fastest shell for Windows.
 
@@ -82,7 +82,7 @@ We recommend this because its recordings help demonstrate program behavior.
 [copy selection to clipboard]: https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction#automatically-copy-selection-to-clipboard
 [CaskaydiaCove Nerd Font]: https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#install-a-nerd-font
 
-[PowerShell 7.4]: https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4#installing-the-msi-package
+[PowerShell]: https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-window
 [Oh My Posh]: https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#customize-your-powershell-prompt-with-oh-my-posh
 [Terminal Icons]: https://learn.microsoft.com/en-us/windows/terminal/tutorials/custom-prompt-setup#use-terminal-icons-to-add-missing-folder-or-file-icons
 
