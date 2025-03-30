@@ -69,7 +69,9 @@ sequenceDiagram
 **Typical application flow**
 1. QT Py sensor node connects and subscribes on boot
 1. App connects and subscribes on launch
-1. App broadcasts the `identify` command to its group
-1. Nodes in the group publish their `$DESCRIPTOR` topics in response
+1. App publishes the identify action to the `broadcast` topic
+   - All sensor nodes publish to their `$DESCRIPTOR` topic in response
+1. App publishes an action to a specific sensor node's `command` topic
+   - The sensor node publishes to its `result` topic response
 
 # Source code structure
