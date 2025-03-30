@@ -49,7 +49,7 @@ If you're new to GitHub or want a crash course, we recommend this reading order
 [How-to Guide]: How‐to-Guide
 [Design Doc]: Design-Doc-1-Overview
 
-[Walkthrough 1 Tools]: ../Walkthrough-1-Tools
-[Walkthrough 2 Git]: ../Walkthrough-2-Git
-[Walkthrough 3 Python]: ../Walkthrough-3-Python
-[Walkthrough 4 QT Py]: ../Walkthrough-4-QT-Py
+[Walkthrough 1 Tools]: Walkthrough-1-Tools
+[Walkthrough 2 Git]: Walkthrough-2-Git
+[Walkthrough 3 Python]: Walkthrough-3-Python
+[Walkthrough 4 QT Py]: Walkthrough-4-QT-Py
