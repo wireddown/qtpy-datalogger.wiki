@@ -33,9 +33,55 @@ Before nodes can connect to the MQTT server, the Windows firewall must allow ext
    netsh advfirewall firewall add rule name='Mosquitto MQTT: allow inbound on port 1883 from local subnet' program='C:\Program Files\mosquitto\mosquitto.exe' dir=in action=allow service=any description='This rule allows MQTT clients on the local subnet to connect to this host' profile=private localip=any remoteip=localsubnet localport=1883 remoteport=any protocol=tcp interfacetype=any
    ```
 
+Option-by-option [explanation for `netsh advfirewall`].
+
+```pwsh
+# Add a new firewall rule
+netsh advfirewall firewall add rule
+
+   # Free-text name
+   name='Mosquitto MQTT: allow inbound on port 1883 from local subnet'
+
+   # Which program to guard
+   program='C:\Program Files\mosquitto\mosquitto.exe'
+
+   # Which direction connections happen
+   dir=in
+
+   # Which action to take when a connection is requested
+   action=allow
+
+   # Which service instance to allow
+   service=any
+
+   # Free-text description
+   description='This rule allows MQTT clients on the local subnet to connect to this host'
+
+   # Which security zone
+   profile=private
+
+   # Which local addresses to match
+   localip=any
+
+   # Which external addresses to match
+   remoteip=localsubnet
+
+   # Which local port to use
+   localport=1883
+
+   # Which external port to use
+   remoteport=any
+
+   # Which network protocol to use
+   protocol=tcp
+
+   # Which network interface to use
+   interfacetype=any
+```
+
 # Command: `qtpy-datalogger server`
 
-Added and **[demonstrated in PR 58](https://github.com/wireddown/qt-py-s3-daq-app/pull/58)**
+Added and **[demonstrated in PR 58]**
 
 ## Status
 
@@ -123,3 +169,6 @@ qtpy-datalogger connect --node NODE_ID
 
 [Mosquitto MQTT server]: https://mosquitto.org/download/
 [Mosquitto configuration file]: https://mosquitto.org/man/mosquitto-conf-5.html
+
+[explanation for `netsh advfirewall`]: https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd734783(v=ws.10)
+[demonstrated in PR 58]: https://github.com/wireddown/qt-py-s3-daq-app/pull/58
