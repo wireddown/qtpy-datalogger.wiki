@@ -5,8 +5,8 @@ graph LR
     AP(🛜 Access Point)
     App(🐍 App)
     MQTT(📨 MQTT)
-    QTPy(🐍 QT Py S3 🅰️)
-    QTPy2(🐍 QT Py S3 🅱️)
+    QTPy(🐍 QT Py 🅰️)
+    QTPy2(🐍 QT Py 🅱️)
 
     subgraph "🌐 Network"
         AP
@@ -24,13 +24,11 @@ graph LR
 ```
 
 **PC host**
-
-- 🐍 Runs the `qtpy-datalogger` application
+- 🐍 Runs the `qtpy-datalogger` application program
 - 📨 Runs an MQTT broker service
 
 **QT Py device**
-
-- 🐍 Runs the `qtpy-datalogger` sensor node
+- 🐍 Runs the `qtpy-datalogger` sensor node program
 - 🛜 Uses WiFi to connect to the MQTT broker service
 
 # Communication structure
@@ -41,16 +39,37 @@ sequenceDiagram
     🐍 QT Py->>📨 MQTT: subscribe
     🐍 App->>📨 MQTT: connect
     🐍 App->>📨 MQTT: subscribe
-    🐍 App->>+📨 MQTT: identify
-    📨 MQTT->>+🐍 QT Py: identify
-    🐍 QT Py-->>-📨 MQTT: $DESCRIPTOR
-    📨 MQTT-->>-🐍 App: $DESCRIPTOR
-    🐍 App->>+📨 MQTT: command
-    📨 MQTT->>+🐍 QT Py: command
-    🐍 QT Py-->>-📨 MQTT: result
-    📨 MQTT-->>-🐍 App: result
+    🐍 App->>+📨 MQTT: identify 📨
+    📨 MQTT->>+🐍 QT Py: identify 📨
+    🐍 QT Py-->>-📨 MQTT: $DESCRIPTOR 📨
+    📨 MQTT-->>-🐍 App: $DESCRIPTOR 📨
+    🐍 App->>+📨 MQTT: command 📨
+    📨 MQTT->>+🐍 QT Py: command 📨
+    🐍 QT Py-->>-📨 MQTT: result 📨
+    📨 MQTT-->>-🐍 App: result 📨
     🐍 App->>📨 MQTT: unsubscribe
     🐍 App->>📨 MQTT: disconnect
 ```
+
+**Actors in the system**
+1. **📨 MQTT broker service**
+   - Running all the time
+   - Accepts connections from MQTT clients
+   - Receives messages from MQTT clients on specific topics
+   - Forwards messages to any subscribers of those topics
+1. **🐍 App**
+   - Runs when the user starts the program
+   - Connects to the MQTT broker as a client
+   - Sends messages to discover and control QT Py nodes
+1. **🐍 QT Py**
+   - Runs when power is applied
+   - Connects to the MQTT broker as a client
+   - Responds to messages
+
+**Typical application flow**
+1. QT Py sensor node connects and subscribes on boot
+1. App connects and subscribes on launch
+1. App broadcasts the `identify` command to its group
+1. Nodes in the group publish their `$DESCRIPTOR` topics in response
 
 # Source code structure
