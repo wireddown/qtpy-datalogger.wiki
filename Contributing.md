@@ -145,7 +145,7 @@ poe fix
 qtpy-datalogger equip --newer-files-only
 
 # When changes require new support libraries
-qtpy-datalogger equip
+qtpy-datalogger equip [--force]
 
 # ▶️ Run new code
 qtpy-datalogger ...
