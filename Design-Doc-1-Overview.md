@@ -53,7 +53,7 @@ sequenceDiagram
 
 **Actors in the system**
 1. **📨 MQTT broker service**
-   - Running all the time
+   - Runs when the PC boots
    - Accepts connections from MQTT clients
    - Receives messages from MQTT clients on specific topics
    - Forwards messages to any subscribers of those topics
