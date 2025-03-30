@@ -35,6 +35,8 @@ Before nodes can connect to the MQTT server, the Windows firewall must allow ext
 
 # Command: `qtpy-datalogger server`
 
+Added and **[demonstrated in PR 58](https://github.com/wireddown/qt-py-s3-daq-app/pull/58)**
+
 ## Status
 
 Use the `server` command to get the status of the MQTT broker.
