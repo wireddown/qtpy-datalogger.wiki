@@ -9,7 +9,7 @@ We recommend the [Mosquitto MQTT server] from the Eclipse Foundation.
 
 ## MQTT server
 
-1. Confirm that the server starts automatically
+1. Confirm that the service starts automatically
    - Open `services.msc` from the Windows run menu
    - Find the entry for `Mosquitto Broker` and confirm the value in the `Startup Type` column shows `Automatic`
 1. Update the server configuration to listen for connections on the conventional MQTT port
@@ -20,7 +20,7 @@ We recommend the [Mosquitto MQTT server] from the Eclipse Foundation.
      listener 1883
      allow_anonymous true
      ```
-   - Use `services.msc` to restart the server so that it reloads its settings
+   - Use `services.msc` to restart the service so that it reloads its settings
    - When you upgrade the server, the installer replaces the configuration file with a new copy
      - Update the configuration file like before and restart the server
 
