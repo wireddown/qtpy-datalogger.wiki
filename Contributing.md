@@ -74,12 +74,14 @@ qtpy-datalogger connect --discover-only
 
 ## PC dev loop
 
+**Once you create and checkout a branch**
+
 ```pwsh
 # Get upstream changes
-git pull
+git fetch origin/main
 
 # Replay your changes on the new main
-git rebase
+git rebase origin/main
 
 # Install dependency updates 
 poetry install --sync
