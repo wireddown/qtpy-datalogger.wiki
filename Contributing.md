@@ -131,7 +131,9 @@ poe fix
 
 ## QT Py dev loop
 
-**Connect** the QT Py device to the computer with **USB**
+- **Connect** the QT Py device to the computer with **USB**
+- Use `qtpy-datalogger server --observer` to monitor the messages sent between nodes and the host
+- Use `qtpy-datalogger connect --port COMxx` to monitor the main run loop on the QT Py node
 
 ```pwsh
 # ✍️ Save source code changes
