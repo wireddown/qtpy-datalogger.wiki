@@ -40,14 +40,14 @@ If you're new to GitHub or want a crash course, we recommend this reading order
 1. [How-to Guide]
 
 
-[create a wiki request]: ../../issues/new/choose
-[create a help request]: ../../issues/new/choose
-[create a bug report]: ../../issues/new/choose
-[Troubleshooting]: ../Troubleshooting
-[Contributing]: ../Contributing
-[Project Workflows]: ../Project-Workflows
-[How-to Guide]: ../How‐to-Guide
-[Design Doc]: ../Design-Doc-1-Overview
+[create a wiki request]: ../issues/new/choose
+[create a help request]: ../issues/new/choose
+[create a bug report]: ../issues/new/choose
+[Troubleshooting]: Troubleshooting
+[Contributing]: Contributing
+[Project Workflows]: Project-Workflows
+[How-to Guide]: How‐to-Guide
+[Design Doc]: Design-Doc-1-Overview
 
 [Walkthrough 1 Tools]: ../Walkthrough-1-Tools
 [Walkthrough 2 Git]: ../Walkthrough-2-Git
