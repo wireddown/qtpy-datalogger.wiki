@@ -116,7 +116,7 @@ qtpy-datalogger [OPTIONS]
 - Use `qtpy-datalogger server --observer` to monitor the messages sent between nodes and the host
 - Use `qtpy-datalogger connect --port COMxx` to monitor the main run loop on the QT Py node
 
-```
+```pwsh
 # ✍️ Save source code changes
 
 # ▶️ Run new code
