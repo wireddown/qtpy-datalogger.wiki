@@ -90,7 +90,7 @@ When using an **unpublished** development branch
 git fetch origin/main
 
 # Replay and resolve your changes on the new main
-# - Use 'git merge origin/main' if you published your branch
+# - If you published your branch, use 'git merge origin/main'
 git rebase origin/main
 
 # Install dependency updates 
