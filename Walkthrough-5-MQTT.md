@@ -2,7 +2,7 @@
 
 We recommend the [Mosquitto MQTT server] from the Eclipse Foundation.
 
-1. Download the binary exe installer for Windows
+1. Download the 64-bit binary exe installer for Windows
 1. Run the installer and keep the default options
 
 # Configuration
