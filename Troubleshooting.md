@@ -48,3 +48,24 @@ poetry self show
 # Show VS Code extension information
 code --list-extensions --show-versions
 ```
+
+# 💻 Runtime environment
+
+These commands show information about the environment's configuration. Run these in PowerShell.
+
+```pwsh
+# Confirm dependencies are satisfied
+poetry check
+
+# Enter the virtual environment
+poetry shell
+
+# Confirm MQTT server readiness
+qtpy-datalogger server
+
+# Confirm QT Py detection
+qtpy-datalogger connect --discover-only
+
+# Detect differences between node and source code
+qtpy-datalogger equip --compare
+```
