@@ -21,8 +21,9 @@ Please see [Project Workflows] for next steps.
 
 If you want to tinker with the code or open pull requests, go to the [Contributing] page.
 
-- To learn how this project tests and analyzes its code, go to the [Walkthrough 3 Python] page.
-- To learn how to debug the code or maintain the project, go to the [How-to Guide] page.
+- To learn how this project **tests and analyzes** its code, go to the [Walkthrough 3 Python] page.
+- To learn how to **debug the code or maintain** the project, go to the [How-to Guide] page.
+- To learn about the **code design and structure**, go to the [Design Doc] pages.
 
 If want to share your changes, thank you for your effort 🙇
 Please see [Project Workflows] for next steps.
@@ -39,15 +40,16 @@ If you're new to GitHub or want a crash course, we recommend this reading order
 1. [How-to Guide]
 
 
-[create a wiki request]: ../issues/new/choose
-[create a help request]: ../issues/new/choose
-[create a bug report]: ../issues/new/choose
-[Troubleshooting]: Troubleshooting
-[Contributing]: Contributing
-[Project Workflows]: Project-Workflows
-[How-to Guide]: How‐to-Guide
+[create a wiki request]: ../../issues/new/choose
+[create a help request]: ../../issues/new/choose
+[create a bug report]: ../../issues/new/choose
+[Troubleshooting]: ../Troubleshooting
+[Contributing]: ../Contributing
+[Project Workflows]: ../Project-Workflows
+[How-to Guide]: ../How‐to-Guide
+[Design Doc]: ../Design-Doc-1-Overview
 
-[Walkthrough 1 Tools]: Walkthrough-1-Tools
-[Walkthrough 2 Git]: Walkthrough-2-Git
-[Walkthrough 3 Python]: Walkthrough-3-Python
-[Walkthrough 4 QT Py]: Walkthrough-4-QT-Py
+[Walkthrough 1 Tools]: ../Walkthrough-1-Tools
+[Walkthrough 2 Git]: ../Walkthrough-2-Git
+[Walkthrough 3 Python]: ../Walkthrough-3-Python
+[Walkthrough 4 QT Py]: ../Walkthrough-4-QT-Py
