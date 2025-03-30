@@ -60,6 +60,8 @@ QTPY_NODE_GROUP="zone1"
 
 ## Ready check
 
+**Connect** the QT Py device to the computer with **USB**.
+
 ```pwsh
 # Get latest from upstream
 git switch main
@@ -101,6 +103,8 @@ poetry shell
 
 # Run the program
 qtpy-datalogger [OPTIONS]
+
+# ✍️ Make source code changes
 
 # Run the tests
 poe test
