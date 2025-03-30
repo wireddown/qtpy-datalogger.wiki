@@ -60,7 +60,7 @@ QTPY_NODE_GROUP="zone1"
 
 ## Ready check
 
-**Connect** the QT Py device to the computer with **USB**.
+**Connect** the QT Py device to the computer with **USB**
 
 ```pwsh
 # Get latest from upstream
@@ -81,9 +81,15 @@ qtpy-datalogger server
 
 # Confirm QT Py detection
 qtpy-datalogger connect --discover-only
+
+# Confirm node readiness
+qtpy-datalogger equip --compare
+
+# Install or upgrade node runtime
+qtpy-datalogger equip
 ```
 
-## PC dev loop
+## Branch updates
 
 When using an **unpublished** development branch
 
@@ -92,7 +98,7 @@ When using an **unpublished** development branch
 git fetch origin/main
 
 # Replay and resolve your changes on the new main
-# - If you published your branch, use 'git merge origin/main'
+# - If you published your branch, use: git merge origin/main
 git rebase origin/main
 
 # Install dependency updates 
@@ -103,8 +109,15 @@ poetry shell
 
 # Run the program
 qtpy-datalogger [OPTIONS]
+```
 
-# ✍️ Make source code changes
+## PC dev loop
+
+```
+# ✍️ Save source code changes
+
+# ▶️ Run new code
+qtpy-datalogger ...
 
 # Run the tests
 poe test
@@ -117,6 +130,30 @@ poe fix
 ```
 
 ## QT Py dev loop
+
+**Connect** the QT Py device to the computer with **USB**
+
+```pwsh
+# ✍️ Save source code changes
+
+# Update the code on the QT Py device
+qtpy-datalogger equip --newer-files-only
+
+# When changes require new support libraries
+qtpy-datalogger equip
+
+# ▶️ Run new code
+qtpy-datalogger ...
+
+# Run the tests
+poe test
+
+# Run the analyzers
+poe lint
+
+# Apply the safe analyzer fixes
+poe fix
+```
 
 # 📚 Reference documentation
 
