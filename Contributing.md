@@ -162,8 +162,8 @@ poe fix
 | Name          | Purpose | Link |
 |---------------|---------|------|
 | **Python**    | 🐍 Language | https://docs.python.org/3.11/index.html |
-| - **standard library** |  | https://docs.python.org/3.11/library/index.html |
-| - **language reference** |  | https://docs.python.org/3.11/reference/index.html |
+| - **Standard library** |  | https://docs.python.org/3.11/library/index.html |
+| - **Language reference** |  | https://docs.python.org/3.11/reference/index.html |
 | **Host PC**   |  |  |
 | - **pyenv-win** | ⚙️ Core tool | https://pyenv-win.github.io/pyenv-win/ |
 | - **pipx**      | ⚙️ Core tool | https://pipx.pypa.io/stable/ |
@@ -175,15 +175,18 @@ poe fix
 | - **click**     | ⌨️ Command line interface | https://click.palletsprojects.com/en/8.1.x/ |
 | - **pySerial**  | ☎️ Serial port IO | https://pyserial.readthedocs.io/en/stable/pyserial.html |
 | - **wmi**       | 💾 Windows system inspection | https://timgolden.me.uk/python/wmi/contents.html |
+| - **psutil**    | 🧰 System and process utilities | https://psutil.readthedocs.io/en/latest/ |
+| - **gmqtt**     | 📨 MQTT client | https://github.com/wialon/gmqtt |
+| - **mosquitto** | 📡 MQTT server | https://mosquitto.org/ | 
 | - **circup**    | 🤖 QT Py tool | https://github.com/adafruit/circup?tab=readme-ov-file#usage |
 | **QT Py ESP32-S3** |  |  |
 | - **Core modules** | 🛠️ Built-in board IO support | https://docs.circuitpython.org/en/stable/shared-bindings/index.html |
 | - **Standard library** | 🛠️ Built-in language support | https://docs.circuitpython.org/en/stable/docs/library/index.html |
 | - **External modules** | 🩺 Sensor and peripheral support | https://docs.circuitpython.org/projects/bundle/en/stable/drivers.html |
 | - **CircuitPython** | 🔰 Getting started guide | https://learn.adafruit.com/welcome-to-circuitpython/overview |
+| - **MiniMQTT** | 📨 MQTT client for CircuitPython | https://docs.circuitpython.org/projects/minimqtt/en/latest/index.html |
 | - **ASCII**     | 🔠 Binary codes for serial characters | https://ss64.com/ascii.html |
 | - **XTerm**     | ⌨️ Code sequences for terminals | https://invisible-island.net/xterm/ctlseqs/ctlseqs.html |
-
 
 # 🖖 Pull requests and Issues
 
