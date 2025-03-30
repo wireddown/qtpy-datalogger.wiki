@@ -92,6 +92,25 @@ Use the `server --publish TOPIC MESSAGE` command to send a string message to a t
 
 ## Connect
 
+In order to connect to the QT Py device wirelessly, the sensor node runtime needs to be installed.
+Connect the QT Py to the computer with USB and run this command.
+
+```pwsh
+# Install or upgrade node runtime
+qtpy-datalogger equip
+```
+
+In addition, the QT Py device needs the WiFi credentials and MQTT server details.
+Add these lines to the `settings.toml` file in the root folder of the device.
+When using Mosquitto, the broker's IP address is the IP address of the host PC.
+
+```toml
+CIRCUITPY_WIFI_SSID="__YOUR_WIFI_NETWORK_NAME__"
+CIRCUITPY_WIFI_PASSWORD="__YOUR_WIFI_NETWORK_PASSWORD__"
+QTPY_BROKER_IP_ADDRESS="__YOUR_MQTT_BROKER_IP_ADDRESS__"
+QTPY_NODE_GROUP="zone1"
+```
+
 Use these `qtpy-datalogger` commands to confirm connectivity
 
 ```pwsh
