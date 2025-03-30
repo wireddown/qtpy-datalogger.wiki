@@ -40,7 +40,7 @@ Before nodes can connect to the MQTT server, the Windows firewall must allow ext
 Use the `server` command to get the status of the MQTT broker.
 If there are problems, the command prints warning lines with details.
 
-Example: ✅ running and ready
+✅ **Example:** running and ready
 
 **`> qtpy-datalogger server`**
 
@@ -54,7 +54,7 @@ INFO           Server  Listening on port 1883
 INFO         Firewall  Open on port 1883
 ```
 
-Example: ⚠️ installed, but unconfigured
+⚠️ **Example:** installed, but unconfigured
 
 **`> qtpy-datalogger server`**
 
