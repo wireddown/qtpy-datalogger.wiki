@@ -113,6 +113,9 @@ qtpy-datalogger [OPTIONS]
 
 ## PC dev loop
 
+- Use `qtpy-datalogger server --observer` to monitor the messages sent between nodes and the host
+- Use `qtpy-datalogger connect --port COMxx` to monitor the main run loop on the QT Py node
+
 ```
 # ✍️ Save source code changes
 
