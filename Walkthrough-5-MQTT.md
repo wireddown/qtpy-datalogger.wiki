@@ -56,7 +56,7 @@ INFO           Server  Listening on port 1883
 INFO         Firewall  Open on port 1883
 ```
 
-⚠️ **Example:** installed, but unconfigured
+⛔ **Example:** installed, but unconfigured
 
 **`> qtpy-datalogger server`**
 
@@ -89,6 +89,18 @@ Use the `server --observe` command to capture and print all messages sent to the
 ## Publish
 
 Use the `server --publish TOPIC MESSAGE` command to send a string message to a topic.
+
+## Connect
+
+Use these `qtpy-datalogger` commands to confirm connectivity
+
+```pwsh
+# Scan for nodes on the network
+qtpy-datalogger connect --discover-only
+
+# Connect using MQTT
+qtpy-datalogger connect --node NODE_ID
+```
 
 [Mosquitto MQTT server]: https://mosquitto.org/download/
 [Mosquitto configuration file]: https://mosquitto.org/man/mosquitto-conf-5.html
