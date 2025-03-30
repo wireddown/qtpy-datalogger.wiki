@@ -33,6 +33,24 @@ graph LR
 - 🐍 Runs the `qtpy-datalogger` sensor node
 - 🛜 Uses WiFi to connect to the MQTT broker service
 
-# Processing unit structure
+# Communication structure
+
+```mermaid
+sequenceDiagram
+    🐍 QT Py->>📨 MQTT: connect
+    🐍 QT Py->>📨 MQTT: subscribe
+    🐍 App->>📨 MQTT: connect
+    🐍 App->>📨 MQTT: subscribe
+    🐍 App->>+📨 MQTT: identify
+    📨 MQTT->>+🐍 QT Py: identify
+    🐍 QT Py-->>-📨 MQTT: $DESCRIPTOR
+    📨 MQTT-->>-🐍 App: $DESCRIPTOR
+    🐍 App->>+📨 MQTT: command
+    📨 MQTT->>+🐍 QT Py: command
+    🐍 QT Py-->>-📨 MQTT: result
+    📨 MQTT-->>-🐍 App: result
+    🐍 App->>📨 MQTT: unsubscribe
+    🐍 App->>📨 MQTT: disconnect
+```
 
 # Source code structure
