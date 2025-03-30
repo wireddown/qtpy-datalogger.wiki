@@ -1,14 +1,16 @@
 # 🏠 Setup
 
-- Requirements
-  - git
-  - Python
-    - pyenv
-    - pipx
-    - poetry
-    - poe
-  - QT Py tools
-    - circup
+Requirements
+- git
+- Python
+  - pyenv
+  - pipx
+  - poetry
+  - poe
+- QT Py tools
+  - circup
+- Services
+  - MQTT broker
 
 ## Do once
 
@@ -42,8 +44,32 @@ git clone https://github.com/wireddown/qt-py-s3-daq-app.git
 cd qt-py-s3-daq-app
 
 # Install the dependencies
-poetry install
+poetry install --sync
+```
+
+- [Install and configure](Walkthrough-5-MQTT) the MQTT broker
+- Configure the QT Py device
+  - Add these lines to the `settings.toml` file in the root folder of the device
+
+**settings.toml**
+```toml
+CIRCUITPY_WIFI_SSID="__YOUR_WIFI_NETWORK_NAME__"
+CIRCUITPY_WIFI_PASSWORD="__YOUR_WIFI_NETWORK_PASSWORD__"
+QTPY_BROKER_IP_ADDRESS="__YOUR_MQTT_IP_ADDRESS__"
+QTPY_NODE_GROUP="zone1"
+```
+
+## Ready check
+
+```pwsh
+# Confirm dependencies are satisfied
 poetry check
+
+# Confirm MQTT server readiness
+qtpy-datalogger server
+
+# Confirm QT Py detection
+qtpy-datalogger connect --discover-only
 ```
 
 ## PC dev loop
@@ -114,3 +140,4 @@ If the tools and commands referenced above are not on your system, follow the in
 1. [Git](Walkthrough-2-Git)
 1. [Python](Walkthrough-3-Python)
 1. [QT Py](Walkthrough-4-QT-Py)
+1. [MQTT](Walkthrough-5-MQTT)
