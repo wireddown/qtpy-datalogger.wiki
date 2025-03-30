@@ -161,7 +161,9 @@ poe fix
 
 | Name          | Purpose | Link |
 |---------------|---------|------|
-| **Python**    | 🐍 Language | https://docs.python.org/3/ |
+| **Python**    | 🐍 Language | https://docs.python.org/3.11/index.html |
+| - **standard library** |  | https://docs.python.org/3.11/library/index.html |
+| - **language reference** |  | https://docs.python.org/3.11/reference/index.html |
 | **Host PC**   |  |  |
 | - **pyenv-win** | ⚙️ Core tool | https://pyenv-win.github.io/pyenv-win/ |
 | - **pipx**      | ⚙️ Core tool | https://pipx.pypa.io/stable/ |
