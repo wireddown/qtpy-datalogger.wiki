@@ -16,7 +16,7 @@ Requirements
 
 ℹ️ If these tools and commands are not on your system, go to the section [First time setup](#-first-time-setup) at the bottom.
 
-**Install and configure tools**
+**Install and configure Python tools**
 
 ```pwsh
 # Install Python
@@ -36,22 +36,21 @@ poetry self add 'poethepoet[poetry_plugin]'
 pipx install circup
 ```
 
-**Initialize the application environment**
+**Get the source**
 
 ```pwsh
-# Get the source
 git clone https://github.com/wireddown/qt-py-s3-daq-app.git
 cd qt-py-s3-daq-app
-
-# Install the dependencies
-poetry install --sync
 ```
 
-- [Install and configure](Walkthrough-5-MQTT) the MQTT broker
-- Configure the QT Py device
-  - Add these lines to the `settings.toml` file in the root folder of the device
+**Initialize services**
 
-**settings.toml**
+[Install and configure](Walkthrough-5-MQTT) the MQTT broker
+
+**Initialize QT Py device**
+
+Add these lines to the `settings.toml` file in the root folder of the device
+
 ```toml
 CIRCUITPY_WIFI_SSID="__YOUR_WIFI_NETWORK_NAME__"
 CIRCUITPY_WIFI_PASSWORD="__YOUR_WIFI_NETWORK_PASSWORD__"
@@ -62,8 +61,18 @@ QTPY_NODE_GROUP="zone1"
 ## Ready check
 
 ```pwsh
+# Get latest from upstream
+git switch main
+git pull
+
+# Install the dependencies
+poetry install --sync
+
 # Confirm dependencies are satisfied
 poetry check
+
+# Enter the virtual environment
+poetry shell
 
 # Confirm MQTT server readiness
 qtpy-datalogger server
@@ -74,13 +83,14 @@ qtpy-datalogger connect --discover-only
 
 ## PC dev loop
 
-**Once you create and checkout a branch**
+When using an **unpublished** development branch
 
 ```pwsh
 # Get upstream changes
 git fetch origin/main
 
-# Replay your changes on the new main
+# Replay and resolve your changes on the new main
+# - Use 'git merge origin/main' if you published your branch
 git rebase origin/main
 
 # Install dependency updates 
