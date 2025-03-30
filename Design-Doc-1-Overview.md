@@ -55,7 +55,7 @@ sequenceDiagram
 1. **📨 MQTT broker service**
    - Runs when the PC boots
    - Accepts connections from MQTT clients
-   - Receives messages from MQTT clients on specific topics
+   - Receives messages from clients on specific topics
    - Forwards messages to any subscribers of those topics
 1. **🐍 Datalogger app**
    - Runs when the user starts the program
