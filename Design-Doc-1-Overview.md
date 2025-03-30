@@ -57,11 +57,11 @@ sequenceDiagram
    - Accepts connections from MQTT clients
    - Receives messages from MQTT clients on specific topics
    - Forwards messages to any subscribers of those topics
-1. **🐍 App**
+1. **🐍 Datalogger app**
    - Runs when the user starts the program
    - Connects to the MQTT broker as a client
    - Sends messages to discover and control QT Py nodes
-1. **🐍 QT Py**
+1. **🐍 QT Py sensor node**
    - Runs when power is applied
    - Connects to the MQTT broker as a client
    - Responds to messages
