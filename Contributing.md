@@ -161,6 +161,12 @@ poe fix
 
 # 📚 Reference documentation
 
+## For this project
+
+Design documents for this project are in the wiki under the [**Design Doc X**](Design-Doc-1-Overview) series.
+
+## For support libraries
+
 | Name          | Purpose | Link |
 |---------------|---------|------|
 | **Python**    | 🐍 Language | https://docs.python.org/3.11/index.html |
