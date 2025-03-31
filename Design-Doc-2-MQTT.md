@@ -1,16 +1,16 @@
-# Clients
+# 🤖 Clients
 
 ## Host
 
 ## Node
 
-# Topics
+# #️⃣ Topics
 
 ## Group
 
 ## Node
 
-# Payloads
+# 📨 Payloads
 
 ## `$DESCRIPTOR`
 
