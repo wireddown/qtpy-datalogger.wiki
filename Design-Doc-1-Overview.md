@@ -76,11 +76,17 @@ sequenceDiagram
 
 # Source code structure
 
-## App
+## Directory map
 
-**Entry point** -- [`console.py`](../src/qtpy_datalogger/console.py)
-- Uses `click` library to implement the command line interface commands and options
-- Commands then forward to handlers in other source files
+```
+📂 qtpy_datalogger   -- holds both app and node source files
+   📂 sensor_node    -- holds only node source files
+      📂 snsr        -- sensor_node runtime
+         📂 node     -- shared classes and functions
+         📂 pysh     -- implements the UART shell
+```
+
+## App
 
 **`> qtpy-datalogger --help`**
 ```txt
@@ -109,6 +115,10 @@ Commands:
   Help and home page: https://github.com/wireddown/qt-py-s3-daq-app/wiki
 ```
 
+**Entry point** -- [`console.py`](../src/qtpy_datalogger/console.py)
+- Uses `click` library to implement the command line interface commands and options
+- Commands then forward to handlers in other source files
+
 **Commands**
 - `connect` -- [`discovery.py`](../src/qtpy_datalogger/discovery.py)
   - Uses `wmi` library to query disk drives
@@ -120,3 +130,5 @@ Commands:
   - Uses `wmi` library to query services
 
 ## Sensor node
+
+**Entry point** -- [`code.py`](../src/qtpy_datalogger/sensor_node/code.py)
