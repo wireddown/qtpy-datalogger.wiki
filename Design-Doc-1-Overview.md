@@ -86,7 +86,7 @@ sequenceDiagram
          📂 pysh     -- implements the UART shell
 ```
 
-## App
+## Datalogger app
 
 **`> qtpy-datalogger --help`**
 ```txt
