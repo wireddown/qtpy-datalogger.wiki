@@ -1,4 +1,4 @@
-# Physical structure
+# 🧩 Physical structure
 
 ```mermaid
 graph LR
@@ -31,7 +31,7 @@ graph LR
 - 🐍 Runs the `qtpy-datalogger` sensor node program
 - 🛜 Uses WiFi to connect to the MQTT broker service
 
-# Communication structure
+# 📡 Communication structure
 
 ```mermaid
 sequenceDiagram
@@ -74,7 +74,7 @@ sequenceDiagram
 1. App publishes an action to a specific sensor node's `command` topic
    - The sensor node publishes to its `result` topic response
 
-# Source code structure
+# 📄 Source code structure
 
 ## Directory map
 
