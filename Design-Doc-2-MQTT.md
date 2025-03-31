@@ -110,6 +110,8 @@ Node documents and typical use cases
 
 # 📨 Payload structure
 
+Use `qtpy-datalogger server --observe` to inspect live traffic on the network.
+
 ## `$DESCRIPTOR`
 
 ## Action
