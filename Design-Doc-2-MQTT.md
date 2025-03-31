@@ -32,42 +32,81 @@ graph
 
 - Nodes have a unique identifier
 - Nodes join a named group
-- Typically there is one "host" node which controls other client "nodes"
+- Typically there is one "host" node which controls other client "sensor nodes"
 - MQTT topics use a tree structure to allow separate groups with individual nodes within
 
 # #️⃣ Topic structure
 
-## Group
-
 **Topic pattern**
 
-Group topics and typical use cases
+`domain` / `version` / `group` / `node` / `document`
 
-- `qtpy/v1/test-group/acquired-data`
-  - a client publishes to this topic to send sensor data to the group
+| Segment name | Value              | Purpose |
+|--------------|--------------------|---------|
+| `domain`     | `qtpy`             | Namespace for this application |
+| `version`    | `v1`               | Version of the topic and payload API |
+| `group`      | **user defined**   | Namespace for a specific datalogger |
+| `node`       | _automatic_        | Unique name for addressable communication |
+| `document`   | **One** of         |  |
+|              | `acquired-data`    | Receive data from all nodes from the group |
+|              | `broadcast`        | Send to all nodes in the group |
+|              | `log`              | Receive messages from all nodes in the group |
+|              | `$DESCRIPTOR`      | Descriptive identifier for a node |
+|              | `command`          | Send a command to a node |
+|              | `result`           | Receive a result from a node |
+
+**For `group-id-a` above**
+
+```ini
+# Group topics
+qtpy/v1/group-id-a/acquired-data
+qtpy/v1/group-id-a/broadcast
+qtpy/v1/group-id-a/log
+
+# Topics for the host
+qtpy/v1/group-id-a/host-id-1/$DESCRIPTOR
+qtpy/v1/group-id-a/host-id-1/command
+qtpy/v1/group-id-a/host-id-1/result
+
+# Topics for node 1
+qtpy/v1/group-id-a/node-id-1/$DESCRIPTOR
+qtpy/v1/group-id-a/node-id-1/command
+qtpy/v1/group-id-a/node-id-1/result
+
+# Topics for node 2
+qtpy/v1/group-id-a/node-id-2/$DESCRIPTOR
+qtpy/v1/group-id-a/node-id-2/command
+qtpy/v1/group-id-a/node-id-2/result
+```
+
+## Group
+
+Group documents and typical use cases
+
+- `acquired-data`
+  - a sensor node publishes to this topic to send sensor data to the group
   - a host subscribes to this topic to receive sensor data from nodes in the group
-- `qtpy/v1/test-group/broadcast`
-  - a client subscribes to this topic to receive messages for its group
+- `broadcast`
+  - a sensor node subscribes to this topic to receive messages for its group
   - a host publishes to this topic to send every node in the group the same message
-- `qtpy/v1/test-group/log`
-  - a client publishes to this topic to send free-form messages to the group
+- `log`
+  - a sensor node publishes to this topic to send free-form messages to the group
   - a host subscribes to this topic to receive messages from the group
 
 ## Node
 
-Node topics and typical use cases
+Node documents and typical use cases
 
-- `qtpy/v1/test-group/test-node-id/$DESCRIPTOR`
+- `$DESCRIPTOR`
   - a system topic with details describing and identifying the node
-  - both client and host nodes publish to this topic to identify themselves
-  - a host subscribes to the wildcard topic `qtpy/v1/test-group/+/$DESCRIPTOR` to receive all node identifiers
-- `qtpy/v1/test-group/test-node-id/command`
-  - a client subscribes to this topic to receive commands
+  - both sensor and host nodes publish to this topic to identify themselves
+  - a host subscribes to the wildcard topic `qtpy/v1/group-id-a/+/$DESCRIPTOR` to receive all node identifiers
+- `command`
+  - a sensor node subscribes to this topic to receive commands
   - a host publishes to this topic to send commands to the node
-- `qtpy/v1/test-group/test-node-id/result`
-  - a client publishes to this topic to send the outcome from a received command
+- `result`
+  - a sensor node publishes to this topic to send the outcome from a received command
   - a host subscribes to this topic to receive the outcome from a command it sent
-
 
 # 📨 Payload structure
 
