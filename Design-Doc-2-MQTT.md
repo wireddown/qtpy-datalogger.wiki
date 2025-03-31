@@ -48,7 +48,7 @@ graph
 | Segment name | Value              | Purpose |
 |--------------|--------------------|---------|
 | `domain`     | `qtpy`             | Namespace for this application |
-| `version`    | `v1`               | Version of the topic and payload API |
+| `version`    | `v1`               | Version of the API for topics and payloads |
 | `group`      | **user defined**   | Namespace for a specific datalogger |
 | `node`       | _automatic_        | Unique name for addressable communication |
 | `json-document` | **One** of      |  |
