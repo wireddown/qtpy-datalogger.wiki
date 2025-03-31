@@ -111,7 +111,12 @@ Commands:
 
 **Commands**
 - `connect` -- [`discovery.py`](../src/qtpy_datalogger/discovery.py)
+  - Uses `wmi` library to query disk drives
+  - Uses `pyserial` library for UART communication
+  - Uses [`network.py`](../src/qtpy_datalogger/network.py) for MQTT communication
 - `equip` -- [`equip.py`](../src/qtpy_datalogger/equip.py)
+  - Uses `circup` library to install CircuitPython support libraries
 - `server` -- [`server.py`](../src/qtpy_datalogger/server.py)
+  - Uses `wmi` library to query services
 
 ## Sensor node
