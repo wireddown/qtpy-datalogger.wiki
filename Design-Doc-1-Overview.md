@@ -131,4 +131,4 @@ Commands:
 
 ## Sensor node
 
-**Entry point** -- [`code.py`](../tree/main/src/qtpy_datalogger/sensor_node/code.py)
+**Entry point -- [`code.py`](../tree/main/src/qtpy_datalogger/sensor_node/code.py)**
