@@ -37,6 +37,10 @@ graph
 
 # #️⃣ Topic structure
 
+## Source code
+
+[**`mqtt.py`**](../tree/main/src/qtpy_datalogger/sensor_node/snsr/mqtt.py)
+
 **Topic pattern**
 
 `domain` / `version` / `group` / `node` / `json-document`
@@ -111,6 +115,45 @@ Node documents and typical use cases
 # 📨 Payload structure
 
 Use `qtpy-datalogger server --observe` to inspect live traffic on the network.
+
+## Source code
+
+[**`classes.py`**](../tree/main/src/qtpy_datalogger/sensor_node/snsr/classes.py)
+
+**Payload objects**
+
+- `DescriptorPayload`
+  - `DescriptorInformation`
+  - `SenderInformation`
+- `ActionPayload`
+  - `ActionInformation`
+  - `SenderInformation`
+
+**Information objects**
+
+- `DescriptorInformation`
+  - node_id
+  - serial_number
+  - hardware_name
+  - system_name
+  - python_implementation
+  - ip_address
+  - `NoticeInformation`
+    - comment
+    - version
+    - commit
+    - timestamp
+- `SenderInformation`
+  - descriptor_topic
+  - sent_at
+  - `StatusInformation`
+    - used_memory
+    - free_memory
+    - cpu_temperature
+- `ActionInformation`
+  - command
+  - parameters
+  - message_id
 
 ## `$DESCRIPTOR`
 
