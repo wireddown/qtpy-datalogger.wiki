@@ -132,3 +132,5 @@ Commands:
 ## Sensor node
 
 **Entry point -- [`code.py`](../tree/main/src/qtpy_datalogger/sensor_node/code.py)**
+- Uses [**`snsr.core`**](../tree/main/src/qtpy_datalogger/sensor_node/snsr/core.py) to handle UART communication
+- Uses [**`snsr.rxtx`**](../tree/main/src/qtpy_datalogger/sensor_node/snsr/rxtx.py) to handle MQTT communication
