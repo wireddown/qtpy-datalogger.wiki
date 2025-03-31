@@ -75,3 +75,43 @@ sequenceDiagram
    - The sensor node publishes to its `result` topic response
 
 # Source code structure
+
+## App
+
+**Entry point** -- [`console.py`](../src/qtpy_datalogger/console.py)
+- Uses `click` library to implement the command line interface commands and options
+- Commands then forward to handlers in other source files
+
+**`> qtpy-datalogger --help`**
+```txt
+Usage: qtpy-datalogger [OPTIONS] COMMAND [ARGS]...
+
+  QT Py datalogger control program.
+
+Options:
+  --generate-notice PATH          Generate notice.toml file at PATH.
+  --list-builtin-modules BOARD_ID PATH
+                                  Generate modules.toml file at PATH, where
+                                  BOARD_ID is a board name from https://docs.c
+                                  ircuitpython.org/en/stable/shared-
+                                  bindings/support_matrix.html
+  --help                          Show this message and exit.
+  -q, --quiet                     Show only error messages.
+  -v, --verbose                   Enable verbose messages.
+  --version                       Show the version and exit.
+
+Commands:
+  connect  Connect to a serial port, preferring a CircuitPython device,...
+  equip    Install the QT Py Sensor Node runtime on a CircuitPython device.
+  run      Stub entry point for 'run' command.
+  server   Query and control the MQTT server.
+
+  Help and home page: https://github.com/wireddown/qt-py-s3-daq-app/wiki
+```
+
+**Commands**
+- `connect` -- [`discovery.py`](../src/qtpy_datalogger/discovery.py)
+- `equip` -- [`equip.py`](../src/qtpy_datalogger/equip.py)
+- `server` -- [`server.py`](../src/qtpy_datalogger/server.py)
+
+## Sensor node
