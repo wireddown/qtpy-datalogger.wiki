@@ -2,7 +2,7 @@
 
 ## QTPyDevice
 
-This class holds information about a QT Py device. _[See usage in source](https://github.com/search?q=repo%3Awireddown%2Fqt-py-s3-daq-app+QTPyDevice&type=code)_
+This dataclass holds information about a QT Py device. _[See usage in source](https://github.com/search?q=repo%3Awireddown%2Fqt-py-s3-daq-app+QTPyDevice&type=code)_
 
 - These details are **always available**, even for QT Py devices without `qtpy_datalogger` installed
   - `device_description` -- Manufacturer product description for the QT Py device
@@ -21,7 +21,20 @@ This class holds information about a QT Py device. _[See usage in source](https:
 
 ## QTPyController
 
-This class detects and controls QT Py sensor nodes
+This class detects and controls QT Py sensor nodes. _[See usage in source](https://github.com/search?q=repo%3Awireddown%2Fqt-py-s3-daq-app+QTPyController&type=code)_
+
+- **`controller = QTPyController(broker_host, group_id, mac_address, ip_address)`**
+  - Initialize a new `QTPyController` instance with the specified settings
+- **`controller.connect_and_subscribe()`**
+  - Connect the MQTT broker and subscribe to the topics in the `sensor_node` API
+- **`nodes_by_serial_number = controller.scan_for_nodes()`**
+  - Scan the group for `sensor_nodes` and return a dictionary of discovered devices indexed by `serial_number`
+- **`action = controller.send_action(node_id, command_name, parameters)`**
+  - Send a command with the specified parameters to `node_id`
+- **`result, sender = controller.get_matching_result(node_id, action)`**
+  - Monitor the MQTT messages for a matching result to the specified action
+- **`controller.disconnect()`**
+  - Disconnect from the MQTT broker
 
 ## MQTT
 
