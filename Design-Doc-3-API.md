@@ -1,4 +1,36 @@
-# Discovery and connection
+# Discovery and communication
+
+## MQTT
+
+[**`network.py`**](../tree/main/src/qtpy_datalogger/network.py)
+
+Use `query_nodes_from_mqtt()` to get information about any nodes that are online and connected to the MQTT broker.
+
+**`QTPyController`**
+
+Use this class to scan for QT Py devices on the network and communicate with them.
+
+```python
+# Initialize
+controller = QTPyController(...)
+await controller.connect_and_subscribe()
+online_nodes = await controller.scan_for_nodes()
+...
+
+# Main program loop
+sent_action = await controller.send_action(node_id, command_name, command_parameters)
+response_parameters, sender_information = await controller.get_matching_result(node_id, sent_action)
+...
+
+# Exit
+await controller.disconnect()
+```
+
+## Dual mode
+
+[**`discovery.py`**](../tree/main/src/qtpy_datalogger/discovery.py)
+
+Use `discover_qtpy_devices()` to get information about any nodes that connected with USB.
 
 ## QTPyDevice
 
@@ -35,10 +67,6 @@ This class detects and controls QT Py sensor nodes. _[See usage in source](https
   - Monitor the MQTT messages for a matching result to the specified action
 - **`controller.disconnect()`**
   - Disconnect from the MQTT broker
-
-## MQTT
-
-## Dual mode
 
 # Command and result
 
