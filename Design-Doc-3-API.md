@@ -26,11 +26,28 @@ response_parameters, sender_information = await controller.get_matching_result(n
 await controller.disconnect()
 ```
 
-## Dual mode
+## UART
 
 [**`discovery.py`**](../tree/main/src/qtpy_datalogger/discovery.py)
 
-Use `discover_qtpy_devices()` to get information about any nodes that connected with USB.
+Use `discover_qtpy_devices()` to get information about any nodes that are connected with USB.
+
+Use the `pyserial` package to communicate with the device's serial port.
+
+```python
+# Initialize
+qtpy_devices = discover_qtpy_devices()
+uart = serial.serial_for_url(device.com_port, ...)
+uart.open()
+
+# Main program loop
+uart.write(command_bytes)
+result_bytes = uart.read()
+...
+
+# Exit
+uart.close()
+```
 
 ## QTPyDevice
 
