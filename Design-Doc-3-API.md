@@ -87,10 +87,64 @@ This class detects and controls QT Py sensor nodes. _[See usage in source](https
 
 # Command and result
 
+Messages sent to both `command` and `result` topics use the same payload, `ActionPayload`, which contains an `ActionInformation` object and a `SenderInformation` object.
+
 ## ActionInformation
+
+This class has three properties. _[See usage in source](https://github.com/search?q=repo%3Awireddown%2Fqt-py-s3-daq-app+ActionInformation&type=code)_
+- `command`
+  - A string used to specify the action in the message
+  - This string must be the same for both `command` and `result` topics
+- `parameters`
+  - A dictionary used to specify input or output settings
+  - This dictionary can differ between `command` and `result` topics to support the program's needs
+- `message_id`
+  - A string used to identify the action message
+  - This allows the program to match a `result` message to its `command` message
 
 ## Reserved commands
 
 ### `identify`
 
+- This command is the **only** command that **does not use** the `command`-`result` pattern
+- Instead, when a node receives this command, it publishes a `DescriptorPayload` to its `$DESCRIPTOR` topic
+
+```json
+{
+    "command": "identify",
+    "parameters": {},
+    "message_id": "identify-1"
+}
+```
+
 ### `custom`
+
+- This command recreates the behavior of a system call that uses standard-in and standard-out
+- The `parameters` dictionary has one format for the `command` topic and a different format the `result` topic
+  - For `command` topics, the `parameters` dictionary has a single string entry named `input` -- to mimic stdin
+  - For `result` topics, the `parameters` dictionary has two entries
+    - A string entry named `output` -- to mimic stdout
+    - A boolean entry named `complete` -- to support "multi-line" results in MQTT
+
+**When published to `command`**
+```json
+{
+    "command": "custom",
+    "parameters": {
+        "input": "input from keyboard"
+    },
+    "message_id": "custom-1"
+}
+```
+
+**When published to `result`**
+```json
+{
+    "command": "custom"
+    "parameters": {
+        "output": "received: input from keyboard",
+        "complete": true
+    },
+    "message_id": "custom-1",
+}
+```
