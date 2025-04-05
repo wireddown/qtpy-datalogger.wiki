@@ -129,7 +129,7 @@ poetry version major
 
 # 🚀 Release
 
-# ▶️ Manage GitHub Actions
+# ▶️ Manage GitHub actions
 
 ## Creating a new workflow
 
