@@ -72,7 +72,7 @@ sequenceDiagram
 1. App publishes the identify action to the `broadcast` topic
    - All sensor nodes publish to their `$DESCRIPTOR` topic in response
 1. App publishes an action to a specific sensor node's `command` topic
-   - The sensor node publishes to its `result` topic response
+   - The sensor node publishes to its `result` topic in response
 
 # 📄 Source code structure
 
