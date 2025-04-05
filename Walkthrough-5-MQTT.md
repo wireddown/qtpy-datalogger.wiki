@@ -1,11 +1,11 @@
-# Installation
+# 📡 Installation
 
 We recommend the [Mosquitto MQTT server] from the Eclipse Foundation.
 
 1. Download the 64-bit binary exe installer for Windows
 1. Run the installer and keep the default options
 
-# Configuration
+# ⚙️ Configuration
 
 ## MQTT server
 
@@ -79,7 +79,7 @@ netsh advfirewall firewall add rule
    interfacetype=any
 ```
 
-# Command: `qtpy-datalogger server`
+# ✴️ Command: `qtpy-datalogger server`
 
 Added and **[demonstrated in PR 58]**
 
