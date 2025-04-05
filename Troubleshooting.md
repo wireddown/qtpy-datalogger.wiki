@@ -1,4 +1,4 @@
-# 🏠 Development Environment
+# 🏠 Development environment
 
 These commands show information about the tools' versions and configuration. Run these in PowerShell.
 
