@@ -79,7 +79,7 @@ netsh advfirewall firewall add rule
    interfacetype=any
 ```
 
-# ✴️ Command: `qtpy-datalogger server`
+# 📢 Command: `qtpy-datalogger server`
 
 Added and **[demonstrated in PR 58]**
 
