@@ -85,7 +85,7 @@ This class detects and controls QT Py sensor nodes. _[See usage in source](https
 - **`await controller.disconnect()`**
   - Disconnect from the MQTT broker
 
-# Command and result
+# Commands and results
 
 Messages sent to both `command` and `result` topics use the same payload, `ActionPayload`, which contains an `ActionInformation` object and a `SenderInformation` object.
 
