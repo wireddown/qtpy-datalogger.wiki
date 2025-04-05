@@ -102,11 +102,13 @@ This class has three properties. _[See usage in source](https://github.com/searc
   - A string used to identify the action message
   - This allows the program to match a `result` message to its `command` message
 
-## Reserved commands
+## Reserved actions
+
+These action names are defined by the core runtime and programs cannot change their implementation.
 
 ### `identify`
 
-- This command is the **only** command that **does not use** the `command`-`result` pattern
+- This action is the **only** command that **does not use** the `command`-`result` pattern
 - Instead, when a node receives this command, it publishes a `DescriptorPayload` to its `$DESCRIPTOR` topic
 
 ```json
@@ -119,7 +121,7 @@ This class has three properties. _[See usage in source](https://github.com/searc
 
 ### `custom`
 
-- This command recreates the behavior of a system call that uses standard-in and standard-out
+- This action recreates the behavior of a system call that uses standard-in and standard-out
 - The `parameters` dictionary has one format for the `command` topic and a different format the `result` topic
   - For `command` topics, the `parameters` dictionary has a single string entry named `input` -- to mimic stdin
   - For `result` topics, the `parameters` dictionary has two entries
