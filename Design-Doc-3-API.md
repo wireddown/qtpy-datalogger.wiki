@@ -78,7 +78,7 @@ This class detects and controls QT Py sensor nodes. _[See usage in source](https
   - Connect the MQTT broker and subscribe to the topics in the `sensor_node` API
 - **`nodes_by_serial_number = await controller.scan_for_nodes()`**
   - Scan the group for `sensor_nodes` and return a dictionary of discovered devices indexed by `serial_number`
-- **`action = controller.send_action(node_id, command_name, parameters)`**
+- **`action = await controller.send_action(node_id, command_name, parameters)`**
   - Send a command with the specified parameters to `node_id`
 - **`result, sender = await controller.get_matching_result(node_id, action)`**
   - Monitor the MQTT messages for a matching result to the specified action
