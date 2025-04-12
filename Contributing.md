@@ -186,6 +186,7 @@ Design documents for this project are in the wiki under the [**Design Doc X**](D
 | - **psutil**    | 🧰 System and process utilities | https://psutil.readthedocs.io/en/latest/ |
 | - **gmqtt**     | 📨 MQTT client | https://github.com/wialon/gmqtt |
 | - **mosquitto** | 📡 MQTT server | https://mosquitto.org/ | 
+| - **ttkbootstrap** | 🖼️ GUI extension | https://ttkbootstrap.readthedocs.io/en/latest/ |
 | - **circup**    | 🤖 QT Py tool | https://github.com/adafruit/circup?tab=readme-ov-file#usage |
 | **QT Py ESP32-S3** |  |  |
 | - **Core modules** | 🛠️ Built-in board IO support | https://docs.circuitpython.org/en/stable/shared-bindings/index.html |
