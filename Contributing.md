@@ -28,7 +28,7 @@ pyenv global 3.11.9
 python -m pip install --upgrade pip
 python -m pip install --user pipx
 python -m pipx ensurepath
-pipx install poetry
+pipx install poetry==1.8.4
 pipx install poethepoet
 poetry self add 'poethepoet[poetry_plugin]'
 
