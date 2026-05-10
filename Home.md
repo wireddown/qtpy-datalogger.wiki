@@ -19,7 +19,7 @@ Please see [Project Workflows] for next steps.
 
 # 🧑‍💻 Contributing
 
-If you want to tinker with the code or open pull requests, go to the [Contributing] page.
+If you want to tinker with the code or open pull requests, go to the [Develop] page.
 
 - To learn how this project **tests and analyzes** its code, go to the [Walkthrough 3 Python] page.
 - To learn how to **debug the code or maintain** the project, go to the [How-to Guide] page.
@@ -36,7 +36,7 @@ If you're new to GitHub or want a crash course, we recommend this reading order
 1. [Walkthrough 2 Git]
 1. [Walkthrough 3 Python]
 1. [Walkthrough 4 QT Py]
-1. [Contributing]
+1. [Develop]
 1. [How-to Guide]
 
 
@@ -44,7 +44,7 @@ If you're new to GitHub or want a crash course, we recommend this reading order
 [create a help request]: ../issues/new/choose
 [create a bug report]: ../issues/new/choose
 [Troubleshooting]: Troubleshooting
-[Contributing]: Contributing
+[Develop]: https://downtothewire.io/qtpy-datalogger/develop/
 [Project Workflows]: Project-Workflows
 [How-to Guide]: How‐to-Guide
 [Design Doc]: Design-Doc-1-Overview
