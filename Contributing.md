@@ -4,4 +4,4 @@ Please visit [downtothewire.io/**qtpy-datalogger/develop**](https://downtothewir
 
 # Page history
 
-https://github.com/wireddown/qtpy-datalogger/wiki/Troubleshooting/_history
+https://github.com/wireddown/qtpy-datalogger/wiki/Contributing/_history
