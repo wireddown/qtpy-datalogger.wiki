@@ -1,6 +1,6 @@
 # 🚚 Relocated
 
-Please visit [downtothewire.io/**qtpy-datalogger/develop**](https://downtothewire.io/qtpy-datalogger/develop/)
+Please visit [downtothewire.io/**qtpy-datalogger/welcome**](https://downtothewire.io/qtpy-datalogger/welcome/)
 
 # Page history
 
